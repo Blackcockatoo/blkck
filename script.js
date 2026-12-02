@@ -772,7 +772,7 @@
             ${!section.startHere ? linksRow(section) : ''}
             ${!section.startHere ? `<ul class="details">${(section.details || []).map(detail => `<li>${escapeHtml(detail)}</li>`).join('')}</ul>` : ''}
             ${!section.startHere ? projectProofStrip(section) : ''}
-            ${section.startHere ? `<div class="portal-feature"><div><p class="eyebrow">Frankston made. Independently built.</p><h2>Pick a world.<br>Make yourself at home.</h2><p>Art to get lost in. Music to get loud with. Games to master. Tools to grow with.</p><div class="portal-doors"><a href="#games">Play the arcade →</a><a href="#visual-worlds">Explore the art →</a><a href="gov.html">For teachers →</a></div></div>${picture('01_auralia/auralia_cosmic_poster_v1.png', 'Auralia: black birds, butterflies and gold celestial ornament', { eager: true, sizes: '(max-width: 760px) 100vw, 40vw' })}</div>` : ''}
+            ${section.startHere ? `<div class="portal-feature"><div><p class="eyebrow">Blue $nake Studio · Frankston</p><h2>The Living Exhibition</h2><p>Explore six illustrated worlds. Start with a painting, a song or a game and follow the ideas that connect them.</p><div class="portal-doors"><a href="exhibition.html">Enter the exhibition →</a><a href="#games">Play the arcade →</a><a href="gov.html">Schools &amp; councils →</a></div></div>${picture('01_auralia/auralia_cosmic_poster_v1.png', 'Auralia: black birds, butterflies and gold celestial ornament', { eager: true, sizes: '(max-width: 760px) 100vw, 40vw' })}</div>` : ''}
             ${section.startHere && componentHtml.worldMap ? `<div id="worlds">${componentHtml.worldMap}</div>` : ''}
             ${section.startHere ? startHereAudience() : ''}
             ${section.startHere ? featuredProjectsGrid() : ''}

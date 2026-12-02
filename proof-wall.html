@@ -52,6 +52,15 @@
     .pw-filter { display: flex; flex-wrap: wrap; gap: 7px; margin: 28px 0 0; }
     .pw-filter-btn { font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 13px; border: 1px solid rgba(120,214,247,.18); border-radius: 999px; color: var(--muted); text-decoration: none; transition: all .14s; white-space: nowrap; }
     .pw-filter-btn:hover, .pw-filter-btn:focus { border-color: rgba(199,168,106,.55); color: var(--gold-hot); background: rgba(199,168,106,.05); outline: none; }
+    .pw-evidence { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .pw-evidence article { overflow: hidden; border: 1px solid rgba(199,168,106,.35); background: rgba(255,255,255,.04); }
+    .pw-evidence img { display: block; width: 100%; height: clamp(190px, 24vw, 280px); object-fit: contain; background: #090c12; border-bottom: 1px solid rgba(199,168,106,.25); }
+    .pw-evidence article > div { padding: 14px 16px 18px; }
+    .pw-evidence h3 { color: var(--ink); font: 22px Georgia, serif; margin: 9px 0 6px; }
+    .pw-evidence p { color: var(--muted); margin: 0 0 10px; font-size: 14px; line-height: 1.55; }
+    .pw-evidence a { display: inline-block; color: var(--gold-hot); padding-block: 5px; }
+    .pw-evidence a:focus-visible { outline: 2px solid var(--gold-hot); outline-offset: 3px; }
+    @media (max-width: 720px) { .pw-evidence { grid-template-columns: minmax(0, 1fr); } }
     .pw-audience { display: inline-block; font-size: 9px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; padding: 2px 7px; border-radius: 20px; background: rgba(255,255,255,.04); color: var(--dim); margin-left: 4px; vertical-align: middle; }
     .pw-card-cta { margin-top: auto; padding-top: 8px; font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--gold-hot); }
     .pw-card { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border: 1px solid rgba(120,214,247,.18); border-radius: 14px; background: rgba(255,255,255,.04); text-decoration: none; color: var(--ink); transition: transform 180ms ease, border-color 180ms ease, background 180ms ease; }
@@ -68,6 +77,7 @@
       </a>
       <div class="mast-actions">
         <a class="mast-link" href="index.html">Home</a>
+        <a class="mast-link" href="exhibition.html">Exhibition</a>
         <a class="mast-link" href="start.html">Choose your path</a>
         <a class="mast-link" href="https://www.youtube.com/@blkck2" target="_blank" rel="noopener">@blkck2</a>
       </div>
@@ -84,6 +94,7 @@
           <strong style="color:var(--muted);">For QR arrivals:</strong> You're in the right place — everything live is listed below.
         </p>
         <nav class="pw-filter" aria-label="Jump to section">
+          <a class="pw-filter-btn" href="#featured-evidence">Featured work</a>
           <a class="pw-filter-btn" href="#schools">Schools / Parents</a>
           <a class="pw-filter-btn" href="#councils">Councils / Community</a>
           <a class="pw-filter-btn" href="#gallery">Art / Gallery</a>
@@ -92,6 +103,42 @@
           <a class="pw-filter-btn" href="#downloads">Print / Downloads</a>
           <a class="pw-filter-btn" href="#theory">Theory / Lore</a>
         </nav>
+      </section>
+
+      <section class="pw-section" id="featured-evidence" aria-labelledby="pw-evidence-title">
+        <div class="pw-section-head">
+          <h2 id="pw-evidence-title">Featured work</h2>
+          <p>See what you can open, play or listen to today.</p>
+        </div>
+        <div class="pw-evidence">
+          <article>
+            <img src="/exhibition-media/magic-cube.webp" alt="Screenshot of the Magic Rubix Cube with the puzzle controls and all six sides shown" width="1024" height="690" loading="lazy" />
+            <div>
+              <span class="pw-badge prototype">Playable prototype</span>
+              <h3>B$S Magic Rubix Cube</h3>
+              <p>Spin the artwork, scramble and solve the puzzle, or inspect all six faces in Net View.</p>
+              <a href="/magic-cube.html">Play the cube →</a>
+            </div>
+          </article>
+          <article>
+            <img src="/exhibition-media/oracle-warden.webp" alt="Screenshot of Oracle Warden showing the playing field and orb controls" width="1024" height="690" loading="lazy" />
+            <div>
+              <span class="pw-badge prototype">Playable prototype</span>
+              <h3>MOSS60 Oracle Warden</h3>
+              <p>Test shot angles and force against a forecasting opponent. The prediction updates as you play.</p>
+              <a href="/apps/moss60-oracle-warden.html">Open the experiment →</a>
+            </div>
+          </article>
+          <article>
+            <img src="/opt/03_black_wing_crew/bss-black-wing-crew-lucy-640.webp" alt="The studio’s Lucy poster with black wings and gold ornament" loading="lazy" />
+            <div>
+              <span class="pw-badge streaming">Streaming</span>
+              <h3>Neon Venom</h3>
+              <p>Listen to the digital LP and see the lyric sheets, character artwork and QR prints that accompany it.</p>
+              <a href="/black-wing-crew.html">Listen and see the artwork →</a>
+            </div>
+          </article>
+        </div>
       </section>
 
       <!-- PUBLIC PATHWAY -->
