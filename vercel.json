@@ -46,7 +46,7 @@
     },
     {
       "source": "/moss-stomper",
-      "destination": "https://stomps.vercel.app/",
+      "destination": "https://moss-stomper.themossman.chatgpt.site/",
       "permanent": false
     },
     {

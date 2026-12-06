@@ -1,6 +1,5 @@
-// Bump whenever a precached portal file changes so returning visitors receive
-// the restored arcade registry instead of an older cached Games section.
-const CACHE_NAME = 'moss-tree-v32';
+// Bump when precached portal files change.
+const CACHE_NAME = 'moss-tree-v33';
 
 const APP_SHELL = [
   './',

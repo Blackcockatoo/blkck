@@ -332,7 +332,7 @@ window.BSS_STUDIO_SECTIONS = [
       'The invitation is to the work: play MOSS STOMPER, explore the full character spread, or enter STOMPZ — Such Is Life.'
     ],
     links: [
-      { label: 'MOSS STOMPER — Neon Strut', href: 'https://stomps.vercel.app/', className: 'game-link', sub: 'Three buttons. Frankston footwork, signature combos and reactive music.' },
+      { label: 'MOSS STOMPER — Neon Strut', href: 'https://moss-stomper.themossman.chatgpt.site/', className: 'game-link', sub: 'Three buttons. Frankston footwork, signature combos and reactive music.' },
       { label: 'STOMPS — Full character spread', href: 'stomps.html', className: 'album-link', sub: 'Frankston, PFK, the uniform and the walk.' },
       { label: 'STOMPZ — Such Is Life', href: 'https://bss-stompz-such-is-life.themossman.chatgpt.site/', className: 'game-link', sub: 'B$S-sponsored interactive project.' }
     ]
@@ -356,7 +356,7 @@ window.BSS_STUDIO_SECTIONS = [
     ],
     links: [
       // `.game-link` renders its own PLAY chip via CSS, so labels do not repeat it.
-      { label: 'MOSS STOMPER — Neon Strut', href: 'https://stomps.vercel.app/', className: 'game-link', sub: 'Three buttons. Frankston footwork, signature combos and reactive music.' },
+      { label: 'MOSS STOMPER — Neon Strut', href: 'https://moss-stomper.themossman.chatgpt.site/', className: 'game-link', sub: 'Three buttons. Frankston footwork, signature combos and reactive music.' },
       { label: 'Monkey Invaders — Twin Signal', href: 'https://monkey-invaders-enhanced.vercel.app/', className: 'game-link', sub: 'Original restored B$S arcade cabinet.' },
       { label: 'STOMPZ — Such Is Life', href: 'https://bss-stompz-such-is-life.themossman.chatgpt.site/', className: 'game-link', sub: 'B$S sponsored. Original Frankston character.' },
       { label: 'STOMPS — Character introduction', href: 'stomps.html', sub: 'The man, his PFK history, and the movement study.' },
@@ -392,20 +392,14 @@ window.BSS_STUDIO_SECTIONS = [
     // Returning visitors have seen the film — take them straight into the studio.
     let seen = false;
     try { seen = localStorage.getItem(INTRO_SEEN_KEY) === '1'; } catch (error) { /* private mode */ }
-    if (seen) {
-      intro.hidden = true;
-      video.preload = 'none';
-      return;
-    }
-    // First visit: buffer the film unless the visitor prefers reduced motion.
-    video.preload = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      ? 'metadata'
-      : 'auto';
+    const skipEntrance = seen || window.matchMedia('(max-width: 900px), (pointer: coarse)').matches;
+    if (skipEntrance) intro.hidden = true;
+    video.preload = intro.hidden ? 'none' : 'metadata';
 
     const source = video.querySelector('source');
     if (source && source.getAttribute('src') && !source.getAttribute('src').startsWith('/')) {
       source.setAttribute('src', `/${source.getAttribute('src')}`);
-      video.load();
+      if (!intro.hidden) video.load();
     }
 
     // One clear CTA: the gold button always enters the site.
@@ -419,7 +413,12 @@ window.BSS_STUDIO_SECTIONS = [
     };
 
     const closeIntro = () => {
+      if (intro.hidden) return;
       markSeen();
+      const trigger = window.matchMedia('(max-width: 900px)').matches
+        ? document.getElementById('explore-toggle')
+        : document.getElementById('replay-intro');
+      trigger?.focus({ preventScroll: true });
       intro.classList.add('is-leaving');
       window.setTimeout(() => {
         intro.hidden = true;
@@ -472,6 +471,7 @@ window.BSS_STUDIO_SECTIONS = [
     });
 
     // The intro is a modal dialog: start keyboard users on the Enter Studio button.
+    if (intro.hidden) return;
     enter.focus({ preventScroll: true });
 
     // Muted autoplay is only a bonus — never for reduced-motion visitors,
