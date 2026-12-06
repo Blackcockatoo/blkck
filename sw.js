@@ -1,5 +1,5 @@
 // Bump when precached portal files change.
-const CACHE_NAME = 'moss-tree-v33';
+const CACHE_NAME = 'moss-tree-v34';
 
 const APP_SHELL = [
   './',

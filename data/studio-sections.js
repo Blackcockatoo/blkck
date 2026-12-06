@@ -332,7 +332,7 @@ window.BSS_STUDIO_SECTIONS = [
       'The invitation is to the work: play MOSS STOMPER, explore the full character spread, or enter STOMPZ — Such Is Life.'
     ],
     links: [
-      { label: 'MOSS STOMPER — Neon Strut', href: 'https://moss-stomper.themossman.chatgpt.site/', className: 'game-link', sub: 'Three buttons. Frankston footwork, signature combos and reactive music.' },
+      { label: 'MOSS STOMPER — Neon Strut', href: 'https://stomps.vercel.app/', className: 'game-link', sub: 'Three buttons. Frankston footwork, signature combos and reactive music.' },
       { label: 'STOMPS — Full character spread', href: 'stomps.html', className: 'album-link', sub: 'Frankston, PFK, the uniform and the walk.' },
       { label: 'STOMPZ — Such Is Life', href: 'https://bss-stompz-such-is-life.themossman.chatgpt.site/', className: 'game-link', sub: 'B$S-sponsored interactive project.' }
     ]
@@ -356,7 +356,7 @@ window.BSS_STUDIO_SECTIONS = [
     ],
     links: [
       // `.game-link` renders its own PLAY chip via CSS, so labels do not repeat it.
-      { label: 'MOSS STOMPER — Neon Strut', href: 'https://moss-stomper.themossman.chatgpt.site/', className: 'game-link', sub: 'Three buttons. Frankston footwork, signature combos and reactive music.' },
+      { label: 'MOSS STOMPER — Neon Strut', href: 'https://stomps.vercel.app/', className: 'game-link', sub: 'Three buttons. Frankston footwork, signature combos and reactive music.' },
       { label: 'Monkey Invaders — Twin Signal', href: 'https://monkey-invaders-enhanced.vercel.app/', className: 'game-link', sub: 'Original restored B$S arcade cabinet.' },
       { label: 'STOMPZ — Such Is Life', href: 'https://bss-stompz-such-is-life.themossman.chatgpt.site/', className: 'game-link', sub: 'B$S sponsored. Original Frankston character.' },
       { label: 'STOMPS — Character introduction', href: 'stomps.html', sub: 'The man, his PFK history, and the movement study.' },

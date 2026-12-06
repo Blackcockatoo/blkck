@@ -48,7 +48,7 @@
       status: 'Live arcade game',
       availability: 'Live',
       desc: 'Three-button Frankston footwork with signature combos, FLOW-reactive music and route mastery grades. Touch, keyboard and gamepad.',
-      href: 'https://moss-stomper.themossman.chatgpt.site/'
+      href: 'https://stomps.vercel.app/'
     }),
     Object.freeze({
       id: 'monkey-invaders',

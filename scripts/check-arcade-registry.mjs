@@ -25,7 +25,7 @@ for (const requiredText of [
   "slug: 'games'",
   "status: 'Live'",
   'https://monkey-invaders-enhanced.vercel.app/',
-  'https://moss-stomper.themossman.chatgpt.site/',
+  'https://stomps.vercel.app/',
   'https://bubblehex.vercel.app/',
   'https://www.bluesnakestudios.com/monkey-invaders.html'
 ]) {
@@ -36,7 +36,7 @@ const indexHtml = read('index.html');
 for (const requiredText of [
   'Games / Arcade',
   'MOSS STOMPER — Neon Strut',
-  'https://moss-stomper.themossman.chatgpt.site/',
+  'https://stomps.vercel.app/',
   'Monkey Invaders — Twin Signal',
   'Bubble Hex',
   'Monkey Invaders — Fruitkind'
@@ -47,7 +47,7 @@ for (const requiredText of [
 const vercel = JSON.parse(read('vercel.json'));
 const redirectBySource = new Map((vercel.redirects || []).map((rule) => [rule.source, rule]));
 const expectedRedirects = new Map([
-  ['/moss-stomper', 'https://moss-stomper.themossman.chatgpt.site/'],
+  ['/moss-stomper', 'https://stomps.vercel.app/'],
   ['/arcade', '/games/'],
   ['/monkey-invaders', 'https://monkey-invaders-enhanced.vercel.app/'],
   ['/monkey-invaders-fruitkind', 'https://www.bluesnakestudios.com/monkey-invaders.html'],
@@ -83,6 +83,6 @@ for (const alias of ['/moss-stomper ', '/arcade ', '/monkey-invaders ', '/bubble
 const swCacheVersion = Number((read('sw.js').match(/moss-tree-v(\d+)/) || [])[1] || 0);
 assert(swCacheVersion >= 22, 'Service worker cache must be at least moss-tree-v22.');
 
-assert(read('stomps.html').includes('https://moss-stomper.themossman.chatgpt.site/'), 'Character page must link to the live MOSS STOMPER game.');
+assert(read('stomps.html').includes('https://stomps.vercel.app/'), 'Character page must link to the live MOSS STOMPER game.');
 
 console.log('Arcade registry and route configuration verified.');
