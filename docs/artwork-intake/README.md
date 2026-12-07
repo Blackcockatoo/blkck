@@ -31,3 +31,16 @@ The seven monochrome Old Vic State sheets are stored under [held-colouring](held
 ## Adding another batch
 
 Use a descriptive filename in the closest project folder. Add one inventory row per asset or derivative with its supplied filename, dimensions and proposed placement. Pick one lead per destination and record alternates without swapping the leading piece until the page can be reviewed as a whole. Keep originals with the source material. This branch carries web-ready WebP files, plus silent MP4 loops and stills for the animated sources.
+
+## Latest drop · 7 December 2026
+
+| Destination | Placement |
+| --- | --- |
+| Studio entrance | Use the wide [Omen studio emblem](studio/omen-studio-emblem.webp) as the artwork beside the exhibition title. It already has its own lettering, so the page title and button should sit outside the image. Offer the [moonlit studio ident](studio/bss-moonlit-ident.mp4) from its poster as a separate play action. |
+| Auralia and The Omen | Lead with the [lunar profile](gallery/auralia-lunar-profile.webp) and follow with the seated portrait. Make a small film strip for the three Auralia clips. The birds-at-dusk piece leads from her exhibit into the Omen and Black Archive. |
+| STOMPZ feature | Lead with the wide [Frankston After Dark](stompz/frankston-after-dark.webp) artwork. Display the two portrait and square posters in full underneath. Give the character and music feature its own visual identity, with a clearly named link to the playable Moss Stomper cabinet. |
+| Black Wing Crew | The supplied Lucy still matches the [portrait already in the repo](../../03_black_wing_crew/bss-black-wing-crew-lucy.jpg). Reuse it and add [Lucy’s motion portrait](black-wing-crew/lucy-motion.mp4) near the sound room’s play action. |
+| Bubble Hex | Put the new animated familiar roster below the cabinet entrance and pair it with the existing detailed familiar guide. Show the still first on phones. |
+| Black Archive | Give [The Thought That Thought Itself](archive/the-thought-that-thought-itself.webp) a reading layout. Show the full broadside beside a readable HTML transcription so the verse remains legible on a phone. |
+
+Keep portraits in portrait frames. These short films retain their source audio and should load from still covers on tap. Review speech and add captions where needed before publishing. The familiar GIF has a silent web video and a static fallback.
