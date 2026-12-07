@@ -44,3 +44,9 @@ Use a descriptive filename in the closest project folder. Add one inventory row 
 | Black Archive | Give [The Thought That Thought Itself](archive/the-thought-that-thought-itself.webp) a reading layout. Show the full broadside beside a readable HTML transcription so the verse remains legible on a phone. |
 
 Keep portraits in portrait frames. These short films retain their source audio and should load from still covers on tap. Review speech and add captions where needed before publishing. The familiar GIF has a silent web video and a static fallback.
+
+### Arcade follow-up
+
+Use the [crossing gameplay clip](arcade/moss-stomper-crossing-gameplay.mp4) as the evidence beside Play Moss Stomper. The [foreshore loop](arcade/moss-stomper-foreshore-motion.mp4) can sit in the cabinet's visual introduction. Pair the individual Stomp animation and the Mossquake poster with a short, readable control guide. Verify the currently supported keyboard and touch moves before using the keyboard instructions printed on the poster. Keep the pigeon joke in a short extras gallery below the main cabinet details.
+
+The two More from Blue $nake Studio layouts are cross-promo posters. Use the square artwork where there is enough width and keep the portrait as a poster alternative. Give Bubble Hex, Moss Stomper and MetaPet individually labelled links beside the art. The re-uploaded `2480.png` matches the existing [Neon Strut poster](arcade/neon-strut-frankston-poster.webp). Lucy's [Moon and Wings film](black-wing-crew/lucy-moon-and-wings.mp4) adds a portrait-format alternative to the wide Black Wing Crew clip.
