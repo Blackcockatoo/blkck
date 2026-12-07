@@ -1,0 +1,33 @@
+# BLKCK2 artwork intake
+
+This is the staging collection for the next visual update. The inventory records the source filename and proposed use for every asset. Keep adding new drops here until the first layout is approved.
+
+## Visual direction
+
+Let people recognise the work before they have to read about it. The homepage introduces the studio with a single lead image and a short set of illustrated entrances. Each project gets one artwork that sets the mood and one useful visual, such as a character guide, a diagram or a clip of the actual work. Captions explain what the image shows. Project names and actions stay in real page text so they can be read, translated and tapped on a phone.
+
+The old-gold and obsidian exhibition frame connects the rooms. Inside it the Arcade gets its own neon dusk, MetaPet gets cobalt, Schools gets mint, and the Black Archive gets ink and parchment. Keep poster text uncropped and give horizontal art enough room to read on a narrow screen.
+
+## First placement pass
+
+| Destination | Lead art | Supporting material and placement |
+| --- | --- | --- |
+| Homepage and Arcade | [Neon Strut foreshore](arcade/neon-strut-foreshore.webp) | On the homepage, use this as the Arcade doorway. In the arcade, give Moss Stomper its own card and link to the playable cabinet. Put the Damo and Frankston posters in the Moss Stomper feature where their lettering can be read at full size. |
+| Bubble Hex | [Vesper and Jade](arcade/bubble-hex-vesper-and-jade.webp) | Place the title animation beside the cabinet entrance. The Choose Your Hex and Familiars posters sit below the Play link as character and helper guides. |
+| Consumer MetaPet | [Orbital Garden](metapet/orbital-garden.webp) | Keep the standalone cobalt mascot next to the care-state example. Use the four stages poster within the evolution explanation, with labels in HTML. The DNA odds poster is a reference until its numerical claim is verified. |
+| Schools pathway | [Shape Discovery](school/shape-discovery.webp) | Lead the classroom introduction with the mint mascot. Add the mascot motion only where it helps. Use the privacy poster alongside the current school policy wording after checking its claims. |
+| Black Archive and Old Vic State | [Victorian Statesman seal](archive/victorian-statesman-seal.webp) | Pair the seal with [The Ledger Reads the Ruler](archive/ledger-reads-the-ruler.webp). Display both as fictional studio artefacts with enough space to inspect details. |
+
+The existing route candidates are the homepage, `/games/`, `/stomps.html`, `/meta-pet.html`, `/gov.html` and `/old-vic-state/`. The draft Living Exhibition in [PR #44](https://github.com/Blackcockatoo/blkck/pull/44) is the candidate for the dedicated museum layout. Verify its status and the current routes before wiring the images in.
+
+## Motion and phone layouts
+
+Use the staged still as the starting state for each clip. Let visitors play or pause the short silent loop when they want to see it. Keep stills available for reduced-motion users. Load the first image immediately and defer art lower on the page. Check narrow portrait layouts before choosing final crops, then test that the Play and Learn links stay easy to find.
+
+## Held for later
+
+The seven monochrome Old Vic State sheets are stored under [held-colouring](held-colouring/). Their source dimensions and linework are preserved. The digital colouring editor and page placement are on hold.
+
+## Adding another batch
+
+Use a descriptive filename in the closest project folder. Add one inventory row per asset or derivative with its supplied filename, dimensions and proposed placement. Pick one lead per destination and record alternates without swapping the leading piece until the page can be reviewed as a whole. Keep originals with the source material. This branch carries web-ready WebP files, plus silent MP4 loops and stills for the animated sources.
