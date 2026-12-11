@@ -144,3 +144,17 @@
 .ex-pet-shape[data-pose="cocoon"] span { width: 44px; background: repeating-linear-gradient(145deg, #183c66 0 8px, #315980 8px 10px); }
 .ex-pet-shape[data-pose="awakening"]::before { transform: translateX(-13px) rotate(-20deg); }
 .ex-pet-shape[data-pose="awakening"]::after { transform: translateX(13px) scaleX(-1) rotate(-20deg); }
+
+/* Recent visual collection — preserve the complete poster and portrait. */
+#latest-art { border-top: 1px solid var(--line); }
+.ex-new-art { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.ex-new-art-card { margin: 0; min-width: 0; border: 1px solid var(--line); background: var(--panel); }
+.ex-new-art-card > a { display: block; background: #09090d; }
+.ex-new-art-card img { display: block; width: 100%; height: clamp(180px, 28vw, 340px); object-fit: contain; }
+.ex-new-art-card figcaption { display: grid; gap: .3rem; padding: .9rem; }
+.ex-new-art-card figcaption strong { color: var(--ink); }
+.ex-new-art-card figcaption span { color: var(--muted); font-size: .9rem; }
+.ex-new-art-card figcaption a { display: inline-flex; align-items: center; min-height: 44px; color: var(--gold); }
+.ex-new-art-card a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+@media (max-width: 880px) { .ex-new-art { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .ex-new-art { grid-template-columns: minmax(0, 1fr); } .ex-new-art-card img { height: auto; max-height: 440px; } }
