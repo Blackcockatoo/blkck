@@ -33,6 +33,14 @@
     .fg-chapter h2 { margin: 0 0 22px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(24px,3.5vw,38px); font-weight: 400; color: var(--ink); border-bottom: 1px solid rgba(120,214,247,.1); padding-bottom: 12px; }
     .fg-chapter .eyebrow { margin: 0 0 8px; }
     .fg-body { max-width: 720px; }
+    .fg-studio { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 280px); align-items: start; gap: 24px; }
+    .fg-crest { margin: 0; }
+    .fg-crest img { display: block; width: 100%; height: auto; border: 1px solid rgba(199,168,106,.35); border-radius: 14px; }
+    .fg-crest figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
+    @media (max-width: 640px) {
+      .fg-studio { grid-template-columns: 1fr; }
+      .fg-crest { width: min(100%, 280px); }
+    }
     .fg-body p { font-size: 15px; color: var(--muted); line-height: 1.8; margin-bottom: 18px; }
     .fg-body p:last-child { margin-bottom: 0; }
     .fg-body strong { color: var(--ink); }
@@ -60,6 +68,7 @@
     .fg-footer a:hover { color: var(--gold-hot); }
     @media (max-width: 540px) { .fg-shell { padding-top: 96px; } .entity-grid { grid-template-columns: 1fr; } .symbol-map li { grid-template-columns: 1fr; gap: 4px; } }
   </style>
+  <link rel="stylesheet" href="/studio-media.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -107,10 +116,42 @@
       <section class="fg-chapter" aria-label="Blue Snake Studio">
         <p class="eyebrow">Chapter 2</p>
         <h2>Blue $nake Studio.</h2>
-        <div class="fg-body">
-          <p><strong>Blue $nake Studio</strong> (B$S) is Tom's production entity. It's the name under which all the work is published, branded and connected. The dollar sign in the middle of "Snake" is intentional: knowledge coiled inside commercial form. The serpent eating the currency symbol and returning something else.</p>
-          <p>The studio doesn't specialise. It operates across education technology, music, visual art and symbolic systems simultaneously — not because it's trying to do everything, but because the work is genuinely connected at the level of pattern. A painting informs a number. A chant informs a classroom tool. The same base-60 geometry powers the digital DNA of Meta-Pet and the circular structure of Moss 60.</p>
-          <p><strong>blkck2.com</strong> is the portal — the entrance point to the whole universe. The address is an abbreviation of "black cockatoo" written twice: the bird, mirrored, the central recurring figure in every layer of the work.</p>
+        <div class="fg-studio">
+          <div class="fg-body">
+            <p><strong>Blue $nake Studio</strong> (B$S) is Tom's production entity. It's the name under which all the work is published, branded and connected. The dollar sign in the middle of "Snake" is intentional: knowledge coiled inside commercial form. The serpent eating the currency symbol and returning something else.</p>
+            <p>The studio doesn't specialise. It operates across education technology, music, visual art and symbolic systems simultaneously — not because it's trying to do everything, but because the work is genuinely connected at the level of pattern. A painting informs a number. A chant informs a classroom tool. The same base-60 geometry powers the digital DNA of Meta-Pet and the circular structure of Moss 60.</p>
+            <p><strong>blkck2.com</strong> is the portal — the entrance point to the whole universe. The address is an abbreviation of "black cockatoo" written twice: the bird, mirrored, the central recurring figure in every layer of the work.</p>
+          </div>
+          <figure class="fg-crest">
+            <a href="/opt/studio-artwork/winged-serpent-crest-960.webp" aria-label="Open the full Blue Snake Studio crest">
+              <img src="/opt/studio-artwork/winged-serpent-crest-480.webp"
+                   srcset="/opt/studio-artwork/winged-serpent-crest-480.webp 480w, /opt/studio-artwork/winged-serpent-crest-960.webp 960w"
+                   sizes="280px" width="960" height="960" loading="lazy" decoding="async"
+                   alt="A cobalt serpent with four white wings, framed by gold stars and moon phases.">
+            </a>
+            <figcaption>Blue $nake Studio winged serpent crest</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="fg-chapter studio-media-section" id="omen-artwork" aria-labelledby="omen-artwork-title">
+        <h2 id="omen-artwork-title">The Omen in stills and motion.</h2>
+        <figure class="studio-media studio-media-banner">
+          <a href="/opt/studio-artwork/blue-snake-omen-banner.webp"><img src="/opt/studio-artwork/blue-snake-omen-banner.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="A winged cobalt serpent crowns a moonlit scene of black birds, butterflies and ancient ruins."></a>
+          <figcaption>Blue $nake Studio · Black Birds, Dreams, Black Butterflies, Omen</figcaption>
+        </figure>
+        <div class="studio-media-grid">
+          <figure class="studio-media">
+            <a href="/opt/studio-artwork/omen-gold-portrait.webp"><img src="/opt/studio-artwork/omen-gold-portrait.webp" width="1536" height="878" loading="lazy" decoding="async" alt="A woman and a black cockatoo in profile against a gold halo."></a>
+            <figcaption>The gold-halo portrait</figcaption>
+          </figure>
+          <figure class="studio-media studio-media-portrait">
+            <video width="432" height="768" controls playsinline preload="none" poster="/opt/studio-artwork/omen-gold-portrait-film.webp" aria-label="Play the gold-halo portrait film">
+              <source src="/opt/studio-artwork/omen-gold-portrait-film.mp4" type="video/mp4">
+              <a href="/opt/studio-artwork/omen-gold-portrait-film.mp4">Open video</a>
+            </video>
+            <figcaption>Play the gold-halo portrait film</figcaption>
+          </figure>
         </div>
       </section>
 

@@ -1,5 +1,5 @@
-// Bump whenever a precached portal file changes.
-const CACHE_NAME = 'moss-tree-v31';
+// Bump when precached portal files change.
+const CACHE_NAME = 'moss-tree-v35';
 
 const APP_SHELL = [
   './',
@@ -40,6 +40,7 @@ const APP_SHELL = [
   './data/store-products.js',
   './bss-components.js',
   './worlds.css',
+  './studio-media.css',
   './downloads/black-wing-crew-lyric-sheet.html',
   './downloads/metapet-starter-sheet.html',
   './downloads/moss-60-glyph-sheet.html',

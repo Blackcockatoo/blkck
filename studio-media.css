@@ -1,0 +1,43 @@
+.studio-media-section {
+  scroll-margin-top: 92px;
+}
+
+.studio-media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  align-items: start;
+  gap: 20px;
+}
+
+.studio-media {
+  min-width: 0;
+  margin: 0;
+  color: inherit;
+}
+
+.studio-media img,
+.studio-media video {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid currentColor;
+  border-radius: 12px;
+  background: #080b11;
+}
+
+.studio-media figcaption {
+  margin-top: 8px;
+  color: inherit;
+  font-size: .875rem;
+  line-height: 1.5;
+}
+
+.studio-media-portrait {
+  width: min(100%, 330px);
+  margin-inline: auto;
+}
+
+.studio-media-banner {
+  margin-bottom: 24px;
+}

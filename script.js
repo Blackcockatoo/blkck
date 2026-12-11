@@ -772,7 +772,7 @@
             ${!section.startHere ? linksRow(section) : ''}
             ${!section.startHere ? `<ul class="details">${(section.details || []).map(detail => `<li>${escapeHtml(detail)}</li>`).join('')}</ul>` : ''}
             ${!section.startHere ? projectProofStrip(section) : ''}
-            ${section.startHere ? `<div class="portal-feature"><div><p class="eyebrow">Blue $nake Studio · Frankston</p><h2>The Living Exhibition</h2><p>Explore six illustrated worlds. Start with a painting, a song or a game and follow the ideas that connect them.</p><div class="portal-doors"><a href="exhibition.html">Enter the exhibition →</a><a href="#games">Play the arcade →</a><a href="gov.html">Schools &amp; councils →</a></div></div>${picture('01_auralia/auralia_cosmic_poster_v1.png', 'Auralia: black birds, butterflies and gold celestial ornament', { eager: true, sizes: '(max-width: 760px) 100vw, 40vw' })}</div>` : ''}
+            ${section.startHere ? `<div class="portal-feature"><div><p class="eyebrow">Blue $nake Studio · Frankston</p><h2>The Living Exhibition</h2><p>Explore six illustrated worlds. Start with a painting, a song or a game and follow the ideas that connect them.</p><div class="portal-doors"><a href="exhibition.html">Enter the exhibition →</a><a href="#games">Play the arcade →</a><a href="#visual-worlds">Explore the art →</a><a href="gov.html">Schools &amp; councils →</a></div></div>${picture('01_auralia/auralia_cosmic_poster_v1.png', 'Auralia: black birds, butterflies and gold celestial ornament', { eager: true, sizes: '(max-width: 760px) 100vw, 40vw' })}</div>` : ''}
             ${section.startHere && componentHtml.worldMap ? `<div id="worlds">${componentHtml.worldMap}</div>` : ''}
             ${section.startHere ? startHereAudience() : ''}
             ${section.startHere ? featuredProjectsGrid() : ''}
@@ -971,9 +971,21 @@
     });
   }
 
+  const compactPortal = matchMedia('(max-width: 900px)');
+  const exploreToggle = document.getElementById('explore-toggle');
+
+  function setExploreOpen(open) {
+    stage.classList.toggle('is-open', open);
+    exploreToggle.setAttribute('aria-expanded', String(open));
+    exploreToggle.textContent = open ? 'Close menu' : 'Explore';
+    panelWrap.inert = open;
+    if (open) stage.scrollTop = 0;
+  }
+
   function select(index, options = {}) {
     const next = Math.max(0, Math.min(sections.length - 1, index));
     const changed = next !== active;
+    const menuWasOpen = stage.classList.contains('is-open');
     active = next;
     root.style.setProperty('--active', active);
     counter.textContent = String(active + 1).padStart(2, '0');
@@ -995,7 +1007,7 @@
       }
     });
 
-    if (options.focus) {
+    if (options.focus && !compactPortal.matches) {
       const node = document.querySelector(`.node[data-index="${active}"]`);
       if (node) node.focus({ preventScroll: true });
     }
@@ -1006,16 +1018,16 @@
     document.title = activeSec.pageTitle || `${activeSec.label} — Blue $nake Studio · blkck2.com`;
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', activeSec.pageDescription || activeSec.statement);
-    if (changed) {
+    if (changed || menuWasOpen) {
       window.scrollTo({top: 0, behavior: 'instant'});
-      stage.classList.remove('is-open');
-      document.getElementById('explore-toggle').setAttribute('aria-expanded', 'false');
-      document.getElementById('explore-toggle').textContent = 'Explore +';
+      setExploreOpen(false);
     }
-    if (changed && options.focus && matchMedia('(max-width: 760px)').matches) {
+    if (compactPortal.matches && (menuWasOpen || (changed && options.focus))) {
       const heading = panelWrap.querySelector('.panel.is-active h1');
-      heading.tabIndex = -1;
-      heading.focus({preventScroll: true});
+      if (heading) {
+        heading.tabIndex = -1;
+        heading.focus({preventScroll: true});
+      }
     }
     if (changed && status) status.textContent = `${sections[active].label} selected`;
   }
@@ -1134,13 +1146,10 @@
   // The entrance film is fully handled by the gate in data/studio-sections.js,
   // which loads before this file and owns the Enter / sound controls.
   buildTree();
-  const exploreToggle = document.getElementById('explore-toggle');
   exploreToggle.addEventListener('click', () => {
-    const open = stage.classList.toggle('is-open');
-    exploreToggle.setAttribute('aria-expanded', String(open));
-    exploreToggle.textContent = open ? 'Close ×' : 'Explore +';
-    if (open) document.getElementById('project-search').focus();
+    setExploreOpen(!stage.classList.contains('is-open'));
   });
+  compactPortal.addEventListener('change', () => setExploreOpen(false));
   document.getElementById('project-search').addEventListener('input', event => {
     const query = event.target.value.trim().toLowerCase();
     let count = 0;
@@ -1158,12 +1167,16 @@
     document.getElementById('search-empty').hidden = count > 0;
   });
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && stage.classList.contains('is-open')) { exploreToggle.click(); exploreToggle.focus(); }
+    if (event.key === 'Escape' && stage.classList.contains('is-open')) {
+      setExploreOpen(false);
+      exploreToggle.focus();
+    }
   });
   const closeFilm = () => {
     document.getElementById('intro-video').pause();
     document.getElementById('intro-film').hidden = true;
-    document.getElementById('replay-intro').focus();
+    const trigger = compactPortal.matches ? exploreToggle : document.getElementById('replay-intro');
+    trigger.focus({ preventScroll: true });
   };
   document.getElementById('intro-enter').addEventListener('click', closeFilm);
   document.getElementById('intro-sound').addEventListener('click', event => {
@@ -1181,6 +1194,7 @@
     }
   });
   document.getElementById('replay-intro').addEventListener('click', () => {
+    setExploreOpen(false);
     const film = document.getElementById('intro-film');
     film.hidden = false;
     film.classList.remove('is-leaving');

@@ -32,6 +32,19 @@
     .mp-hero { padding-bottom: 48px; border-bottom: 1px solid rgba(120,214,247,.12); margin-bottom: 56px; }
     .mp-hero h1 { margin: 12px 0 16px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(38px, 7vw, 78px); line-height: .9; letter-spacing: -.03em; color: var(--ink); max-width: 760px; }
     .mp-hero .lead { font-size: 18px; color: var(--muted); max-width: 640px; line-height: 1.65; margin: 0 0 28px; }
+    .mp-product-lockup { display: flex; align-items: center; gap: clamp(10px, 2vw, 20px); margin-bottom: 10px; }
+    .mp-product-lockup .mp-product-name { margin: 0; font-size: clamp(42px, 9vw, 88px); }
+    .mp-product-lockup img { display: block; width: clamp(46px, 9vw, 78px); height: auto; }
+    .mp-poster-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 700px; }
+    .mp-poster-grid a { display: block; }
+    .mp-poster-grid img, .mp-dna-art img { display: block; width: 100%; height: auto; border: 1px solid rgba(120,214,247,.2); border-radius: 14px; }
+    .mp-dna-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 320px); align-items: start; gap: 24px; }
+    .mp-dna-art { margin: 0; width: min(100%, 320px); }
+    .mp-dna-art figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+    @media (max-width: 640px) {
+      .mp-poster-grid, .mp-dna-layout { grid-template-columns: 1fr; }
+      .mp-poster-grid { max-width: 400px; }
+    }
     .mp-cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
     .mp-section { margin-bottom: 56px; }
     .mp-section h2 { margin: 0 0 20px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(24px, 3.5vw, 38px); font-weight: 400; color: var(--ink); }
@@ -81,6 +94,7 @@
 <link rel="alternate" hreflang="x-default" href="https://blkck2.com/meta-pet.html">
 <link rel="stylesheet" href="/worlds.css">
 <!-- /bss:head -->
+  <link rel="stylesheet" href="/studio-media.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -102,7 +116,10 @@
       <!-- HERO -->
       <section class="mp-hero">
         <p class="eyebrow">Privacy-first learning companion · Browser-first prototype · Blue $nake Studio</p>
-        <div class="mp-product-name" aria-label="Meta-Pet">Meta-Pet</div>
+        <div class="mp-product-lockup">
+          <img src="/opt/studio-artwork/metapet-mascot-256.webp" alt="" width="256" height="303" decoding="async">
+          <div class="mp-product-name">Meta-Pet</div>
+        </div>
         <h1>For classrooms and families who want better.</h1>
         <div class="trust-strip" role="list" aria-label="Core product commitments">
           <span class="trust-badge" role="listitem">No ads</span>
@@ -123,14 +140,70 @@
         <span class="dev-note">In active development · Not a finished commercial product · Not clinical or medical software · <a href="https://www.metapet.school/legal/privacy" target="_blank" rel="noopener">School Privacy Information</a></span>
       </section>
 
+      <section class="mp-section" aria-labelledby="mp-experiences-title">
+        <h2 id="mp-experiences-title">Explore MetaPet</h2>
+        <div class="mp-poster-grid">
+          <a href="https://www.bluesnakestudios.com/pet">
+            <img src="/opt/studio-artwork/metapet-world-poster-480.webp"
+                 srcset="/opt/studio-artwork/metapet-world-poster-480.webp 480w, /opt/studio-artwork/metapet-world-poster-864.webp 864w"
+                 sizes="(max-width: 432px) calc(100vw - 32px), (max-width: 640px) 400px, 340px"
+                 width="864" height="1536" loading="lazy" decoding="async"
+                 alt="Play MetaPet. The whole MetaPet world lives here.">
+          </a>
+          <a href="https://www.metapet.school/">
+            <img src="/opt/studio-artwork/metapet-school-poster-480.webp"
+                 srcset="/opt/studio-artwork/metapet-school-poster-480.webp 480w, /opt/studio-artwork/metapet-school-poster-864.webp 864w"
+                 sizes="(max-width: 432px) calc(100vw - 32px), (max-width: 640px) 400px, 340px"
+                 width="864" height="1536" loading="lazy" decoding="async"
+                 alt="Visit MetaPet School. 15 minutes, no logins. Years 3–6 with a teacher script, projector slides and print pack.">
+          </a>
+        </div>
+      </section>
+
       <!-- 01 · WHAT IT IS -->
       <section class="mp-section section-anchor" id="what-it-is" aria-label="What Meta-Pet is">
         <p class="eyebrow">01 · What it is</p>
         <h2>A digital companion that gives attention back.</h2>
-        <div style="max-width:680px;">
-          <p style="font-size:15px;color:var(--muted);line-height:1.75;margin-bottom:14px;">Meta-Pet is a concept in active development by The Moss Man / Blue $nake Studio. It combines a digital pet care model with STEAM learning mechanics, pattern recognition tasks and a symbolic identity system powered by Moss 60 base-60 geometry.</p>
-          <p style="font-size:15px;color:var(--muted);line-height:1.75;margin-bottom:14px;">The core idea: a digital companion that children can care for, customise and learn with — without any of the design patterns that extract attention, money or data from children or families.</p>
-          <p style="font-size:15px;color:var(--muted);line-height:1.75;margin-bottom:14px;">The school experience is available at <a href="https://www.metapet.school/" target="_blank" rel="noopener" style="color:var(--gold-hot);">metapet.school</a>. It runs in the browser with no download or student account required by default. School pilot enquiries are welcome.</p>
+        <div class="mp-dna-layout">
+          <div>
+            <p style="font-size:15px;color:var(--muted);line-height:1.75;margin-bottom:14px;">Meta-Pet is a concept in active development by The Moss Man / Blue $nake Studio. It combines a digital pet care model with STEAM learning mechanics, pattern recognition tasks and a symbolic identity system powered by Moss 60 base-60 geometry.</p>
+            <p style="font-size:15px;color:var(--muted);line-height:1.75;margin-bottom:14px;">The core idea: a digital companion that children can care for, customise and learn with — without any of the design patterns that extract attention, money or data from children or families.</p>
+            <p style="font-size:15px;color:var(--muted);line-height:1.75;margin-bottom:14px;">The school experience is available at <a href="https://www.metapet.school/" target="_blank" rel="noopener" style="color:var(--gold-hot);">metapet.school</a>. It runs in the browser with no download or student account required by default. School pilot enquiries are welcome.</p>
+          </div>
+          <figure class="mp-dna-art">
+            <a href="/opt/studio-artwork/metapet-digital-dna-poster-960.webp" aria-label="Open the full MetaPet digital DNA poster">
+              <img src="/opt/studio-artwork/metapet-digital-dna-poster-480.webp"
+                   srcset="/opt/studio-artwork/metapet-digital-dna-poster-480.webp 480w, /opt/studio-artwork/metapet-digital-dna-poster-960.webp 960w"
+                   sizes="320px" width="960" height="960" loading="lazy" decoding="async"
+                   alt="Born from its own DNA. A cobalt MetaPet between two strands of brightly coloured dots.">
+            </a>
+            <figcaption>Each pet starts with a digital DNA sequence that shapes its in-game identity.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="mp-section studio-media-section" id="metapet-maths" aria-labelledby="metapet-maths-title">
+        <h2 id="metapet-maths-title">The maths under your MetaPet</h2>
+        <p class="lead">A newly generated decimal genome has three strands of 60 digits. With ten equally likely choices per digit, that gives 10<sup>180</sup> possible codes. For two independent fresh draws, the chance of a full match is 1 in 10<sup>180</sup>.</p>
+        <div class="studio-media-grid">
+          <figure class="studio-media studio-media-portrait">
+            <a href="/opt/studio-artwork/metapet-odds-poster.webp"><img src="/opt/studio-artwork/metapet-odds-poster.webp" width="864" height="1536" loading="lazy" decoding="async" alt="A cobalt MetaPet beneath three sample digit strands and the headline One in ten to the power of 180."></a>
+            <figcaption>MetaPet DNA odds poster</figcaption>
+          </figure>
+          <figure class="studio-media">
+            <video width="600" height="600" controls playsinline preload="none" loop poster="/opt/studio-artwork/metapet-code-loop.webp" aria-label="Play the digital DNA animation">
+              <source src="/opt/studio-artwork/metapet-code-loop.mp4" type="video/mp4">
+              <a href="/opt/studio-artwork/metapet-code-loop.mp4">Open video</a>
+            </video>
+            <figcaption>Play the digital DNA animation</figcaption>
+          </figure>
+          <figure class="studio-media">
+            <video width="600" height="600" controls playsinline preload="none" loop poster="/opt/studio-artwork/metapet-moss60-orbit.webp" aria-label="Play the Moss 60 orbit">
+              <source src="/opt/studio-artwork/metapet-moss60-orbit.mp4" type="video/mp4">
+              <a href="/opt/studio-artwork/metapet-moss60-orbit.mp4">Open video</a>
+            </video>
+            <figcaption>Play the Moss 60 orbit</figcaption>
+          </figure>
         </div>
       </section>
 
