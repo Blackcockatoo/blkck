@@ -68,10 +68,10 @@
     }),
     Object.freeze({
       id: 'magic-cube',
-      label: 'B$S Magic Rubix Cube',
-      status: 'Playable prototype',
+      label: 'The Memory Cube',
+      status: 'Playable',
       availability: 'Live',
-      desc: 'Six-face 5×5 word cube with art, game and net views. No login or advertising.',
+      desc: 'A six-face word relic with riddles, optional hints and browser-local progress.',
       href: 'magic-cube.html'
     }),
     Object.freeze({

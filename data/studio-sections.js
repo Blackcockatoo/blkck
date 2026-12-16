@@ -345,12 +345,13 @@ window.BSS_STUDIO_SECTIONS = [
     title: 'Games from the studio.',
     statement: 'Playable games and interactive engines from Blue $nake Studio — built in the same mythic universe as the art, music and learning tools. The independent arcade cabinets remain live alongside the portal games.',
     pageTitle: 'Games — MOSS STOMPER, Monkey Invaders, Bubble Hex & the Word Cube · Blue $nake Studio',
-    pageDescription: 'MOSS STOMPER, Monkey Invaders, Bubble Hex, the B$S Six-Face Word Cube, Magic Rubix Cube and Moss 60 Oracle Warden — playable browser games from Blue $nake Studio.',
+    pageDescription: 'MOSS STOMPER, Monkey Invaders, Bubble Hex, the B$S Six-Face Word Cube, the Memory Cube and Moss 60 Oracle Warden — playable browser games from Blue $nake Studio.',
     details: [
       'MOSS STOMPER — three-button Frankston footwork: stride, stomp and style through The Long Way Home. Build FLOW, land signature combos and make the music respond.',
       'Monkey Invaders survives in two distinct cabinets: the Twin Signal build and the newer Fruitkind cabinet with difficulty modes, power-ups and bosses.',
       'Bubble Hex — trap what is chasing you inside a bubble, then burst it. Chambers, maps and chronicles live inside a gothic landscape cabinet.',
       'B$S Six-Face Word Cube — drag to spin a 3D artwork cube with six word-grid faces. Free in the browser, no login.',
+      'The Memory Cube — follow the whispers on six word-carved faces and awaken the relic.',
       'Oracle Warden — the Moss 60 glyph engine, a playable symbolic puzzle.',
       'More games in development as the studio\'s pattern systems are gamified.'
     ],
@@ -364,7 +365,7 @@ window.BSS_STUDIO_SECTIONS = [
       { label: 'Monkey Invaders — Fruitkind', href: 'https://www.bluesnakestudios.com/monkey-invaders.html', className: 'game-link', sub: 'Alternate cabinet with difficulties, power-ups and bosses.' },
       { label: 'Word Cube', href: 'apps/bs-word-cube.html', className: 'game-link', sub: 'Six-face 5×5 word cube.' },
       { label: 'Oracle Warden (Moss 60)', href: 'apps/moss60-oracle-warden.html', className: 'game-link', sub: 'Glyph engine puzzle.' },
-      { label: 'B$S Magic Rubix Cube', href: 'magic-cube.html', sub: 'Art, Game and Net View modes.' },
+      { label: 'The Memory Cube', href: 'magic-cube.html', sub: 'Six carved faces and a riddle on each.' },
       { label: 'Watch @blkck2', href: 'https://www.youtube.com/@blkck2' }
     ],
     featuredIds: ['meta-pet-neon-ornament', 'moss60-geometry-linework', 'meta-pet-digital-genomes', 'meta-pet-companion-portrait']
