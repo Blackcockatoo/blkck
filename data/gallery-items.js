@@ -1559,7 +1559,7 @@ window.BSS_GALLERY_ITEMS = [
   {
     id: 'frankston-writes-back',
     title: 'Write Frankston Off. Frankston Writes Back.',
-    series: 'Frankston 2035',
+    series: 'Frankston',
     medium: 'Digital poster',
     type: 'Civic poster',
     year: '2026',
@@ -1567,6 +1567,17 @@ window.BSS_GALLERY_ITEMS = [
     image: '17_branding_campaigns/frankston-writes-back.jpg',
     tags: ['Frankston', 'black cockatoo', 'serpent', 'Frankston pier', 'banksia', 'B$S'],
     description: 'A gold-and-midnight civic poster: a woman crowned in moon-gold holds a black cockatoo and a coiled serpent above Frankston pier at night, framed by banksias, butterflies and the B$S seal. The line: “Write Frankston off. Frankston writes back.”'
+  },
+  {
+    id: 'frankston-the-other-side-waterfront',
+    title: 'Frankston: The Other Side — Waterfront',
+    series: 'Frankston',
+    medium: '3D map screenshot',
+    type: 'Project Walk',
+    year: '2026',
+    image: '25_frankston_other_side/frankston-the-other-side-waterfront.png',
+    tags: ['Frankston', 'Project Walk', 'waterfront', '3D map', 'B$S'],
+    description: 'A still from Frankston: The Other Side, the Blue $nake Studio Project Walk. A low-poly figure stands on the Frankston waterfront path, looking across grass, trees and the bay, with the walk controls and mini-map on screen.'
   },
   {
     id: 'bwc-lucy-crest-poster',

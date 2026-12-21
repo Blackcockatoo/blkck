@@ -35,7 +35,7 @@ const expectedTruth = {
   'i-ran-lego': ['Live prototype', 'Live'],
   'moss60': ['Research-in-progress', 'Live demo'],
   'frankston-fuji': ['Independent project', 'Live'],
-  'frankston-2035': ['Independent proposal', 'Live artefact'],
+  'frankston-the-other-side': ['Live', 'Live'],
   'black-omen-waahn': ['Research-in-progress', 'Live research map']
 };
 
@@ -52,7 +52,7 @@ assert(!mainScript.includes('const projects = ['), 'Homepage has regained an inl
 
 const studioSections = read('data/studio-sections.js');
 for (const id of Object.keys(expectedTruth)) {
-  if (id === 'i-ran-lego' || id === 'meta-pet' || id === 'teacher-tools' || id === 'black-wing-crew' || id === 'moss60' || id === 'frankston-fuji' || id === 'frankston-2035' || id === 'black-omen-waahn') {
+  if (id === 'i-ran-lego' || id === 'meta-pet' || id === 'teacher-tools' || id === 'black-wing-crew' || id === 'moss60' || id === 'frankston-fuji' || id === 'frankston-the-other-side' || id === 'black-omen-waahn') {
     assert(studioSections.includes(`bssProjectStatus('${id}'`), `Studio section ${id} must consume the portfolio registry.`);
   }
 }
@@ -62,19 +62,19 @@ const truthIndex = indexHtml.indexOf('data/portfolio-truth.js');
 const sectionsIndex = indexHtml.indexOf('data/studio-sections.js');
 assert(truthIndex >= 0 && truthIndex < sectionsIndex, 'index.html must load portfolio truth before studio sections.');
 
-for (const page of ['meta-pet.html', 'press-kit.html', 'frankston-2035.html']) {
+for (const page of ['meta-pet.html', 'press-kit.html']) {
   const html = read(page);
   assert(html.includes('data/portfolio-truth.js'), `${page} must load portfolio truth.`);
   assert(html.includes('data/portfolio-status.js'), `${page} must hydrate status text from the registry.`);
 }
 
-const frankstonHtml = read('frankston-2035.html');
-assert(!frankstonHtml.includes('src="script.js"'), 'frankston-2035.html must not load the index-only portal script.');
-assert(!frankstonHtml.includes('data/studio-sections.js'), 'frankston-2035.html must not load index-only studio sections.');
+const frankstonHtml = read('frankston-the-other-side/index.html');
+assert(frankstonHtml.includes('https://frankston-the-other-side.vercel.app/'), 'Frankston: The Other Side page must link to the live walk.');
+assert(!frankstonHtml.includes('Frankston 2035'), 'Frankston: The Other Side page still mentions Frankston 2035.');
 
 const publicCopy = [
   'field-guide.html',
-  'frankston-2035.html',
+  'frankston-the-other-side/index.html',
   'gov.html',
   'index.html',
   'meta-pet.html',

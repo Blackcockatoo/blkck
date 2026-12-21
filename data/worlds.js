@@ -23,11 +23,11 @@
       { slug: 'black-omen-waahn', track: 'art', page: 'generated', short: 'Black Omen research map, led by cultural respect.' },
       { slug: 'moss60', track: 'art', page: 'generated', short: 'Visual mathematics: sixty-fold geometry and glyphs.' },
       { slug: 'print-street-pack', track: 'art', page: 'generated', short: 'QR drops, crests and street posters to print.' },
-      { slug: 'games', track: 'play', page: 'generated', short: 'MOSS STOMPER, Monkey Invaders, Bubble Hex and more.' },
+      { slug: 'games', track: 'play', page: 'generated', short: 'MOSS STOMPER, Frankston: The Other Side, Monkey Invaders, Bubble Hex and more.' },
+      { slug: 'frankston-the-other-side', track: 'play', page: 'generated', shareArt: '25_frankston_other_side/frankston-the-other-side-waterfront.png', short: 'Walk central Frankston from the waterfront to the station in a 3D map.' },
       { slug: 'stomps', track: 'play', page: 'existing', href: '/stomps.html', shareArt: 'stomps/media/stompz-golden-omen.jpg', short: 'STOMPS: a Frankston character in film.' },
       { slug: 'meta-pet', track: 'learning', page: 'existing', href: '/meta-pet.html', short: 'A local-first classroom companion.' },
-      { slug: 'teacher-tools', track: 'learning', page: 'existing', href: '/teacher-tools.html', short: 'Printable, Victoria-aware classroom templates.' },
-      { slug: 'frankston-2035', track: 'learning', page: 'existing', href: '/frankston-2035.html', short: 'A community future artefact for Frankston.' }
+      { slug: 'teacher-tools', track: 'learning', page: 'existing', href: '/teacher-tools.html', short: 'Printable, Victoria-aware classroom templates.' }
     ]
   };
   map.worlds.forEach(function (w) { if (!w.href) w.href = '/' + w.slug + '/'; });

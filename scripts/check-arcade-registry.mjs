@@ -26,6 +26,7 @@ for (const requiredText of [
   "status: 'Live'",
   'https://monkey-invaders-enhanced.vercel.app/',
   'https://stomps.vercel.app/',
+  'https://frankston-the-other-side.vercel.app/',
   'https://bubblehex.vercel.app/',
   'https://www.bluesnakestudios.com/monkey-invaders.html'
 ]) {
@@ -35,6 +36,7 @@ for (const requiredText of [
 const indexHtml = read('index.html');
 for (const requiredText of [
   'Games / Arcade',
+  'Frankston: The Other Side',
   'MOSS STOMPER — Neon Strut',
   'https://stomps.vercel.app/',
   'Monkey Invaders — Twin Signal',

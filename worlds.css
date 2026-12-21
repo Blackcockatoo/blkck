@@ -59,6 +59,12 @@ body.bss-page {
 .bss-statement { margin: 0 0 22px; max-width: 44ch; color: #d9d2c2; font: italic 20px/1.5 var(--bss-serif); }
 .bss-hero-art { position: relative; margin: 0; border: 1px solid var(--bss-line); background: #040506; box-shadow: 0 30px 80px -40px rgba(255,120,30,.35); }
 .bss-hero-art img { display: block; width: 100%; height: auto; max-height: 72vh; object-fit: cover; }
+.bss-page[data-world="frankston-the-other-side"] .bss-hero-art img,
+.bss-page[data-world="games"] .bss-hero-art img { object-fit: contain; max-height: none; background: #0b1418; }
+.bss-page[data-world="frankston-the-other-side"] .bss-art img,
+.bss-page[data-world="games"] .bss-art:first-child img { aspect-ratio: 16 / 9; object-fit: contain; background: #0b1418; }
+.bss-card[href*="frankston-the-other-side"] img,
+.bss-card[href$="/games/"] img { aspect-ratio: 16 / 9; object-fit: contain; background: #0b1418; }
 .bss-hero-art::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 50% 40%, transparent 60%, rgba(2,3,4,.6)); }
 @media (max-width: 860px) { .bss-hero { grid-template-columns: 1fr; } .bss-hero-art img { max-height: 62vh; } }
 /* Posters with lettering: always show the whole sheet, never crop the text */

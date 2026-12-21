@@ -88,6 +88,7 @@
    "ctaListen": "Signal Radio सुनें",
    "ctaStore": "प्रिंट देखें",
    "ctaMetaPet": "Meta-Pet आज़माएँ",
+   "ctaWalk": "Frankston: The Other Side पर चलें",
    "featured": "ख़ास दुनियाएँ",
    "fullPortal": "पूरा स्टूडियो देखें (अंग्रेज़ी पोर्टल) →"
   },
@@ -160,11 +161,11 @@
   "black-omen-waahn": "सांस्कृतिक सम्मान से चलने वाला Black Omen शोध-नक्शा।",
   "moss60": "आँखों से दिखने वाला गणित: साठ-गुना ज्यामिति और ग्लिफ़।",
   "print-street-pack": "QR स्टिकर, मुहरें और गलियों के पोस्टर।",
-  "games": "MOSS STOMPER, Monkey Invaders, Bubble Hex और भी बहुत कुछ।",
+  "games": "MOSS STOMPER, Frankston: The Other Side, Monkey Invaders, Bubble Hex और भी बहुत कुछ।",
+  "frankston-the-other-side": "वाटरफ्रंट से स्टेशन तक — फ्रैंकस्टन के केंद्र में 3D नक्शे पर चलिए।",
   "stomps": "STOMPS — फ्रैंकस्टन का एक किरदार, तस्वीरों में।",
   "meta-pet": "डिवाइस पर ही चलने वाला, कक्षा का डिजिटल साथी।",
-  "teacher-tools": "कक्षा के लिए प्रिंट करके तुरंत इस्तेमाल होने वाले टेम्पलेट।",
-  "frankston-2035": "फ्रैंकस्टन के भविष्य की कल्पना करती सामुदायिक कृति।"
+  "teacher-tools": "कक्षा के लिए प्रिंट करके तुरंत इस्तेमाल होने वाले टेम्पलेट।"
  },
  "sections": {
   "start-here": {
@@ -176,6 +177,7 @@
    "pageTitle": "The Moss Man / Blue $nake Studio — कला, संगीत, Meta-Pet, Moss 60",
    "pageDescription": "फ्रैंकस्टन, ऑस्ट्रेलिया से — कला, संगीत, Meta-Pet, Moss 60 और शिक्षकों के लिए टूल।",
    "links": [
+    "Frankston: The Other Side पर चलें",
     "Auralia मुफ़्त फ़ोन थीम",
     "Meta-Pet आज़माएँ",
     "शिक्षक पैक डाउनलोड करें",
@@ -312,22 +314,22 @@
     "स्टूडियो को ईमेल करें"
    ]
   },
-  "frankston-2035": {
-   "label": "Frankston 2035",
-   "eyebrow": "समुदाय के भविष्य की कृति · नागरिक कल्पना",
-   "title": "भविष्य का फ्रैंकस्टन — दिखने वाला और काम का।",
-   "statement": "Frankston 2035 Blue $nake Studio के सामुदायिक काम को एक जगह लाता है: बच्चों के लिए सुरक्षित टूल, स्थानीय कला, स्कूलों तक रास्ते, सार्वजनिक प्रमाण और नागरिक कल्पना।",
-   "pageTitle": "Frankston 2035 — समुदाय के भविष्य की कृति · Blue $nake Studio",
-   "pageDescription": "Frankston 2035 — फ्रैंकस्टन के स्कूलों, काउंसिल, पुस्तकालयों और सामुदायिक साझेदारों के लिए Blue $nake Studio की भविष्य-केंद्रित कृति।",
+  "frankston-the-other-side": {
+   "label": "Frankston: The Other Side",
+   "eyebrow": "Project Walk · 3D नक्शा · फ्रैंकस्टन, ऑस्ट्रेलिया",
+   "title": "फ्रैंकस्टन के दूसरे किनारे पर चलिए।",
+   "statement": "Frankston: The Other Side, Blue $nake Studio का Project Walk है — वाटरफ्रंट से स्टेशन तक फ्रैंकस्टन के केंद्र का 3D नक्शा। Write Frankston off. Frankston writes back.",
+   "pageTitle": "Frankston: The Other Side — Project Walk · Blue $nake Studio",
+   "pageDescription": "Blue $nake Studio के 3D नक्शे पर वाटरफ्रंट से स्टेशन तक फ्रैंकस्टन के केंद्र में चलिए।",
    "details": [
-    "फ्रैंकस्टन पर केंद्रित वर्कशॉप, काउंसिल और स्कूल प्रस्तावों, सार्वजनिक कला नोट्स और सामुदायिक प्रमाण के लिए विभाग।",
-    "इसे रचनात्मक संग्रह और निमंत्रण के रूप में रखा गया है — यह काउंसिल की आधिकारिक योजना या नीति नहीं है।",
-    "स्थानीय, व्यावहारिक और भविष्य की ओर: कला, शिक्षा और सुरक्षित तकनीक को दिखने लायक बनाता Frankston 2035।"
+    "वाटरफ्रंट से स्टेशन तक फ्रैंकस्टन के केंद्र में चलिए। शहर को खींचकर चारों ओर देखिए, फिर स्टिक, कीबोर्ड या फ़र्स्ट-पर्सन व्यू से आगे बढ़िए।",
+    "नक्शा OpenStreetMap, Overture Maps की इमारतों और Geoscience Australia के इलाक़े का उपयोग करता है। उसी वॉक में Gull Run, स्केटपार्क, Countdown आर्केड और पिनबॉल हैं।",
+    "Write Frankston off. Frankston writes back. यह स्टूडियो का चलने लायक फ्रैंकस्टन है — काउंसिल का आधिकारिक नक्शा या पर्यटन गाइड नहीं।"
    ],
    "links": [
-    "Frankston 2035 खोलें",
-    "काउंसिल और स्कूल पेज",
-    "B$S प्रूफ़ वॉल"
+    "Frankston: The Other Side खेलें",
+    "नक्शा डेटा और श्रेय",
+    "स्टूडियो के गेम्स"
    ]
   },
   "black-omen-waahn": {
@@ -455,9 +457,10 @@
    "eyebrow": "खेलें · खोजें · इंटरैक्टिव",
    "title": "स्टूडियो में बने गेम्स।",
    "statement": "Blue $nake Studio के खेलने लायक गेम्स और इंटरैक्टिव इंजन — कला, संगीत और लर्निंग टूल वाले उसी पौराणिक ब्रह्मांड में बने। स्वतंत्र आर्केड गेम पोर्टल के गेम्स के साथ लाइव हैं।",
-   "pageTitle": "गेम्स — MOSS STOMPER, Monkey Invaders, Bubble Hex, Word Cube · Blue $nake Studio",
-   "pageDescription": "MOSS STOMPER, Monkey Invaders, Bubble Hex, B$S Six-Face Word Cube, Magic Rubix Cube और Moss 60 Oracle Warden — ब्राउज़र में खेलिए Blue $nake Studio के गेम्स।",
+   "pageTitle": "गेम्स — Frankston: The Other Side, MOSS STOMPER, Monkey Invaders, Bubble Hex · Blue $nake Studio",
+   "pageDescription": "Frankston: The Other Side, MOSS STOMPER, Monkey Invaders, Bubble Hex, B$S Six-Face Word Cube, Memory Cube और Moss 60 Oracle Warden — ब्राउज़र में खेलिए Blue $nake Studio के गेम्स।",
    "details": [
+    "Frankston: The Other Side — वाटरफ्रंट से स्टेशन तक फ्रैंकस्टन के केंद्र में 3D नक्शे पर चलिए। Write Frankston off. Frankston writes back.",
     "MOSS STOMPER — तीन बटन वाली फ्रैंकस्टन चाल: The Long Way Home पर लंबे क़दम, ठोकर और अंदाज़। FLOW भरिए, सिग्नेचर कॉम्बो लगाइए और संगीत जवाब देगा।",
     "Monkey Invaders के दो कैबिनेट लाइव हैं: Twin Signal संस्करण और नया Fruitkind संस्करण — कठिनाई स्तर, पावर-अप और बॉस-लड़ाई के साथ।",
     "Bubble Hex — जो आपका पीछा करे उसे बुलबुले में क़ैद करके फोड़ दीजिए। गॉथिक दुनिया में कमरे, नक्शे और गाथाएँ।",
@@ -466,6 +469,7 @@
     "स्टूडियो की पैटर्न-प्रणालियों से और भी गेम्स बनाने का प्रयोग जारी है।"
    ],
    "links": [
+    "Frankston: The Other Side",
     "MOSS STOMPER — Neon Strut",
     "Monkey Invaders — Twin Signal",
     "STOMPZ — Such Is Life",
@@ -515,6 +519,12 @@
    "संगीत को सांस्कृतिक आदान-प्रदान, भाषा-अभ्यास और स्कूल-समुदाय के जुड़ाव के काम लाता है।",
    "Frankston → Fuji लिंक, लिरिक शीट की दिशा, ताइको और ताल सीखने के विचार, और द्विभाषी अभ्यास के रास्ते।",
    "काउंसिल, स्कूलों और सिस्टर-सिटी संपर्कों के लिए एक साफ़ एक-पन्ने का परिचय बनाइए।"
+  ],
+  "frankston-the-other-side": [
+   "Blue $nake Studio का Project Walk — वाटरफ्रंट से स्टेशन तक फ्रैंकस्टन के केंद्र का 3D नक्शा।",
+   "यह फ्रैंकस्टन को नारे की तरह नहीं, चलकर देखने लायक जगह की तरह स्क्रीन पर लाता है। Write Frankston off. Frankston writes back.",
+   "लाइव 3D वॉक, Gull Run स्टैम्प, स्केटपार्क, Countdown आर्केड और पिनबॉल। नक्शा डेटा: OpenStreetMap, Overture Maps, Geoscience Australia।",
+   "वॉक खोलिए, वाटरफ्रंट पकड़िए, फिर स्केटपार्क या Countdown की ओर बढ़िए।"
   ],
   "black-omen-waahn": [
    "Black Omen / Waahn के लिए बुनुरोंग धरती पर बूनवुरंग भाषा की खोज — चल रहे शोध के रूप में।",
@@ -628,6 +638,7 @@
   "bss-pattern-architects-poster": "गहरी पृष्ठभूमि पर स्टूडियो के अभिलेख के साथ सुनहरा S लोगो। Pattern Architects — स्टूडियो की कार्य-पद्धति की दृश्य पहचान।",
   "bss-cockatoo-silhouette-mandala": "डाल पर बैठे पीली पूँछ वाले काले कॉकाटू की छाया-आकृति, पीछे सजावटी गोल मंडल और फूलों का सर्पिल, गहरे स्लेटी रंग। सादा और सुरुचिपूर्ण — साइट की पृष्ठभूमि या ब्रांड-तत्व के लिए।",
   "frankston-writes-back": "सुनहरे और आधी रात के रंगों में फ़्रैंकस्टन के लिए एक नागरिक पोस्टर: चाँद-से सुनहरे आभूषणों वाली एक स्त्री रात में फ़्रैंकस्टन पियर के ऊपर एक काले कॉकाटू और कुंडली मारे साँप को थामे है, चारों ओर बैंक्सिया, तितलियाँ और B$S की मुहर। पोस्टर की पंक्ति अंग्रेज़ी में ही है: “Write Frankston off. Frankston writes back.” (फ़्रैंकस्टन को ख़ारिज मत करो — फ़्रैंकस्टन जवाब लिखता है।)",
+  "frankston-the-other-side-waterfront": "Frankston: The Other Side — Blue $nake Studio के Project Walk का दृश्य। कम-पॉली किरदार फ्रैंकस्टन वाटरफ्रंट की पगडंडी पर खड़ा है, सामने घास, पेड़ और खाड़ी; स्क्रीन पर चलने के नियंत्रण और मिनी-मैप भी दिखते हैं।",
   "bwc-lucy-crest-poster": "Black Wing Crew का राजचिह्न पोस्टर: दो सुनहरे साँप और काले पंख B$S / Blue $nake Studio के चिह्न को सजाते हैं, नीचे क्रू जैकेट में Lucy, और दोनों ओर के झंडों पर “Create · Build · Code · Paint · Play” तथा “People · Culture · Art · Game · Community ∞” (रचो · बनाओ · कोड करो · रंगो · खेलो / लोग · संस्कृति · कला · खेल · समुदाय)।",
   "black-wing-cosmic-singing": "तटीय चट्टानों पर गाता पीली पूँछ वाला काला कॉकाटू, सुर ब्रह्मांड और कई चंद्रमाओं तक उठते हुए, सुनहरा सूर्योदय और उड़ान भरता झुंड। एक ही फ़्रेम में B$S की पूरी संगीत-पहचान।",
   "neon-venom-cyberpunk-poster": "टपकता हरा साँप, साइबरपंक शहर, जापानी अक्षर 毒 (ज़हर)। सीधे स्ट्रीमिंग तक ले जाने वाला स्ट्रीट-पोस्टर।",

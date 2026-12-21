@@ -729,6 +729,14 @@
 1024
 ]
 ],
+"19_old_vic_state/collective-cultural-defence.jpg": [
+1672,
+941,
+[
+640,
+1280
+]
+],
 "19_old_vic_state/old-vic-ledger-city.jpeg": [
 1536,
 1024,
@@ -1076,6 +1084,14 @@
 "24_auralia_prints/victorian-ledger-witness.jpeg": [
 1536,
 1024,
+[
+640,
+1280
+]
+],
+"25_frankston_other_side/frankston-the-other-side-waterfront.png": [
+1440,
+900,
 [
 640,
 1280
