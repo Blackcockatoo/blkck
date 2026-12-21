@@ -115,12 +115,12 @@
       href: '#frankston-fuji'
     }),
     Object.freeze({
-      id: 'frankston-2035',
-      label: 'Frankston 2035',
-      status: 'Independent proposal',
-      availability: 'Live artefact',
-      desc: 'A Blue $nake Studio civic-imagination proposal, not an official council plan or policy.',
-      href: 'frankston-2035.html'
+      id: 'frankston-the-other-side',
+      label: 'Frankston: The Other Side',
+      status: 'Live',
+      availability: 'Live',
+      desc: 'Walk central Frankston from the waterfront to the station in a 3D map from Blue $nake Studio.',
+      href: 'frankston-the-other-side/'
     }),
     Object.freeze({
       id: 'black-omen-waahn',

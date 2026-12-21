@@ -17,6 +17,7 @@ window.BSS_STUDIO_SECTIONS = [
     startHere: true,
     details: [],
     links: [
+      { label: 'Walk Frankston: The Other Side', href: 'frankston-the-other-side/', className: 'album-link', sub: '3D map from the waterfront to the station. Write Frankston off. Frankston writes back.' },
       { label: 'Get Auralia — Free Phone Theme', href: 'auralia/', className: 'album-link', sub: 'Six matched Lock + Home pairs. iPhone + Android.' },
       { label: 'Try Meta-Pet', href: 'https://www.bluesnakestudios.com/', className: 'album-link', sub: 'Browser demo. No login.' },
       { label: 'Download Teacher Pack', href: 'https://teachers-secret-cheatsheet.vercel.app/', className: 'album-link', sub: 'Seven printable classroom templates.' },
@@ -28,7 +29,7 @@ window.BSS_STUDIO_SECTIONS = [
       { label: 'YouTube @blkck2', href: 'https://www.youtube.com/@blkck2' },
       { label: 'Email B$S', href: 'mailto:bluesssnakestudio@gmail.com' }
     ],
-    featuredIds: ['frankston-writes-back', 'moss-man-runic-scribe', 'auralia-cosmic-poster', 'bwc-lucy-crest-poster', 'black-wing-chant-sheet', 'neon-venom-enter-dream-qr', 'moss60-geometry-linework', 'painting-bss-woman-cockatoo', 'blue-snake-gold-logo']
+    featuredIds: ['frankston-the-other-side-waterfront', 'frankston-writes-back', 'moss-man-runic-scribe', 'auralia-cosmic-poster', 'bwc-lucy-crest-poster', 'black-wing-chant-sheet', 'neon-venom-enter-dream-qr', 'moss60-geometry-linework', 'painting-bss-woman-cockatoo', 'blue-snake-gold-logo']
   },
   {
     slug: 'moss-man',
@@ -179,25 +180,25 @@ window.BSS_STUDIO_SECTIONS = [
     featuredIds: ['fuji-taiko-scene', 'fuji-lyric-study-sheet', 'fuji-bilingual-chorus', 'fuji-sister-cities-song', 'fuji-pronunciation-sheet']
   },
   {
-    slug: 'frankston-2035',
-    status: bssProjectStatus('frankston-2035', 'Independent proposal'),
-    label: 'Frankston 2035',
-    eyebrow: 'Community future artefact · civic imagination',
-    title: 'Frankston as a visible, useful future.',
-    statement: 'Frankston 2035 gathers the local-facing Blue $nake Studio work into one discoverable project: child-safe tools, community art, school pathways, public proof and civic imagination.',
-    pageTitle: 'Frankston 2035 — Community Future Artefact · Blue $nake Studio',
-    pageDescription: 'Frankston 2035 is a Blue $nake Studio community future artefact for schools, councils, libraries and local collaborators in Frankston.',
+    slug: 'frankston-the-other-side',
+    status: bssProjectStatus('frankston-the-other-side', 'Live'),
+    label: 'Frankston: The Other Side',
+    eyebrow: 'Project Walk · 3D map · Frankston, Australia',
+    title: 'Walk the other side of Frankston.',
+    statement: 'Frankston: The Other Side is a Blue $nake Studio Project Walk: a 3D map of central Frankston from the waterfront to the station. Write Frankston off. Frankston writes back.',
+    pageTitle: 'Frankston: The Other Side — Project Walk · Blue $nake Studio',
+    pageDescription: 'Walk central Frankston from the waterfront to the station in a 3D map from Blue $nake Studio.',
     details: [
-      'Use this branch for Frankston-focused workshop ideas, council/school proposals, public art notes and community-facing proof.',
-      'Frame it as a creative archive and invitation, not an official council plan or policy claim.',
-      'It should feel local, practical and future-facing: Frankston 2035 as art, education and safe technology made visible.'
+      'Walk central Frankston from the waterfront to the station. Drag the city to look around, then move with the stick, keyboard or first-person view.',
+      'The map uses OpenStreetMap, Overture Maps buildings and Geoscience Australia terrain. Gull Run, the skatepark, Countdown arcade and pinball sit inside the same walk.',
+      'Write Frankston off. Frankston writes back. This is a playable Frankston from the studio, not an official council map or tourism guide.'
     ],
     links: [
-      { label: 'Open Frankston 2035', href: 'frankston-2035.html', className: 'album-link' },
-      { label: 'Council / School pathway', href: 'gov.html' },
-      { label: 'B$S Proof Wall', href: 'proof-wall.html#councils' }
+      { label: 'Play Frankston: The Other Side', href: 'https://frankston-the-other-side.vercel.app/', className: 'game-link', sub: 'Open the live 3D walk. No login.' },
+      { label: 'Map data and credits', href: 'https://frankston-the-other-side.vercel.app/credits.html' },
+      { label: 'Games from the studio', href: 'games/' }
     ],
-    featuredIds: ['frankston-writes-back', 'moss-man-frankston-courts', 'moss-man-hope-poster', 'moss-man-notice-poster', 'fuji-sister-cities-song', 'meta-pet-process-overview']
+    featuredIds: ['frankston-the-other-side-waterfront', 'frankston-writes-back']
   },
   {
     slug: 'black-omen-waahn',
@@ -344,9 +345,10 @@ window.BSS_STUDIO_SECTIONS = [
     eyebrow: 'Play · Explore · Interactive',
     title: 'Games from the studio.',
     statement: 'Playable games and interactive engines from Blue $nake Studio — built in the same mythic universe as the art, music and learning tools. The independent arcade cabinets remain live alongside the portal games.',
-    pageTitle: 'Games — MOSS STOMPER, Monkey Invaders, Bubble Hex & the Word Cube · Blue $nake Studio',
-    pageDescription: 'MOSS STOMPER, Monkey Invaders, Bubble Hex, the B$S Six-Face Word Cube, the Memory Cube and Moss 60 Oracle Warden — playable browser games from Blue $nake Studio.',
+    pageTitle: 'Games — Frankston: The Other Side, MOSS STOMPER, Monkey Invaders & Bubble Hex · Blue $nake Studio',
+    pageDescription: 'Frankston: The Other Side, MOSS STOMPER, Monkey Invaders, Bubble Hex, the B$S Six-Face Word Cube, the Memory Cube and Moss 60 Oracle Warden — playable browser games from Blue $nake Studio.',
     details: [
+      'Frankston: The Other Side — walk central Frankston from the waterfront to the station in a 3D map. Write Frankston off. Frankston writes back.',
       'MOSS STOMPER — three-button Frankston footwork: stride, stomp and style through The Long Way Home. Build FLOW, land signature combos and make the music respond.',
       'Monkey Invaders survives in two distinct cabinets: the Twin Signal build and the newer Fruitkind cabinet with difficulty modes, power-ups and bosses.',
       'Bubble Hex — trap what is chasing you inside a bubble, then burst it. Chambers, maps and chronicles live inside a gothic landscape cabinet.',
@@ -357,6 +359,7 @@ window.BSS_STUDIO_SECTIONS = [
     ],
     links: [
       // `.game-link` renders its own PLAY chip via CSS, so labels do not repeat it.
+      { label: 'Frankston: The Other Side', href: 'https://frankston-the-other-side.vercel.app/', className: 'game-link', sub: 'Walk central Frankston from the waterfront to the station in a 3D map.' },
       { label: 'MOSS STOMPER — Neon Strut', href: 'https://stomps.vercel.app/', className: 'game-link', sub: 'Three buttons. Frankston footwork, signature combos and reactive music.' },
       { label: 'Monkey Invaders — Twin Signal', href: 'https://monkey-invaders-enhanced.vercel.app/', className: 'game-link', sub: 'Original restored B$S arcade cabinet.' },
       { label: 'STOMPZ — Such Is Life', href: 'https://bss-stompz-such-is-life.themossman.chatgpt.site/', className: 'game-link', sub: 'B$S sponsored. Original Frankston character.' },
@@ -368,7 +371,7 @@ window.BSS_STUDIO_SECTIONS = [
       { label: 'The Memory Cube', href: 'magic-cube.html', sub: 'Six carved faces and a riddle on each.' },
       { label: 'Watch @blkck2', href: 'https://www.youtube.com/@blkck2' }
     ],
-    featuredIds: ['meta-pet-neon-ornament', 'moss60-geometry-linework', 'meta-pet-digital-genomes', 'meta-pet-companion-portrait']
+    featuredIds: ['frankston-the-other-side-waterfront', 'meta-pet-neon-ornament', 'moss60-geometry-linework', 'meta-pet-digital-genomes', 'meta-pet-companion-portrait']
   }
 ];
 

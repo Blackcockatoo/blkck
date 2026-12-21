@@ -2799,6 +2799,7 @@ a.brand-copy {
    what stretched cards to 1536px-tall slivers. Each card is now a uniform
    4:5 gallery mat; the artwork sits whole inside it (faces, poster text and
    QR stickers never cropped). */
+.art-card[data-series="Frankston"] .card-media { object-fit: contain; background: #0b1418; }
 .art-card .card-media,
 .art-card .card-media.loaded {
   height: auto;

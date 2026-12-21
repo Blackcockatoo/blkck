@@ -139,13 +139,48 @@
     },
     {
       "source": "/frankston-2035",
-      "destination": "/frankston-2035.html",
+      "destination": "/frankston-the-other-side/",
+      "permanent": true
+    },
+    {
+      "source": "/frankston-2035.html",
+      "destination": "/frankston-the-other-side/",
       "permanent": true
     },
     {
       "source": "/2035",
-      "destination": "/frankston-2035.html",
+      "destination": "/frankston-the-other-side/",
       "permanent": true
+    },
+    {
+      "source": "/frankston-the-other-side",
+      "destination": "/frankston-the-other-side/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/frankston-2035",
+      "destination": "/ja/frankston-the-other-side/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/frankston-2035/",
+      "destination": "/ja/frankston-the-other-side/",
+      "permanent": true
+    },
+    {
+      "source": "/hi/frankston-2035",
+      "destination": "/hi/frankston-the-other-side/",
+      "permanent": true
+    },
+    {
+      "source": "/hi/frankston-2035/",
+      "destination": "/hi/frankston-the-other-side/",
+      "permanent": true
+    },
+    {
+      "source": "/other-side",
+      "destination": "https://frankston-the-other-side.vercel.app/",
+      "permanent": false
     },
     {
       "source": "/press-kit",

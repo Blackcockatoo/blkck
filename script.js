@@ -134,6 +134,12 @@
       ['Exists already', 'Teacher\'s Secret Cheatsheet link, Meta-Pet Pilot School, Drive teacher structure and printable pack plan.'],
       ['Next move', 'Make a calm Teacher Tools homepage with quick buttons and downloadable sheets.']
     ],
+    'frankston-the-other-side': [
+      ['What it is', 'A Blue $nake Studio Project Walk: a 3D map of central Frankston from the waterfront to the station.'],
+      ['Why it matters', 'It puts Frankston on screen as a place you can walk, not a slogan. Write Frankston off. Frankston writes back.'],
+      ['Exists already', 'Live 3D walk, Gull Run stamps, skatepark, Countdown arcade and pinball, plus OpenStreetMap, Overture Maps and Geoscience Australia data.'],
+      ['Next move', 'Open the walk, follow the waterfront, then step into the skatepark or Countdown.']
+    ],
     'print-street-pack': [
       ['What it is', 'The physical deployment branch for posters, stickers, QR codes, cards and cutout packs.'],
       ['Why it matters', 'It makes B$S leave the screen and become something people can hold, scan and share.'],
@@ -509,7 +515,7 @@
     const layers = [
       {
         label: 'Proof layer — live tools, music and public work',
-        slugs: ['visual-worlds', 'black-wing-crew', 'frankston-fuji', 'meta-pet', 'teacher-tools', 'print-street-pack', 'games']
+        slugs: ['visual-worlds', 'black-wing-crew', 'frankston-fuji', 'frankston-the-other-side', 'meta-pet', 'teacher-tools', 'print-street-pack', 'games']
       },
       {
         label: 'Lore layer — mythology, symbolic systems and research',
@@ -772,7 +778,8 @@
             ${!section.startHere ? linksRow(section) : ''}
             ${!section.startHere ? `<ul class="details">${(section.details || []).map(detail => `<li>${escapeHtml(detail)}</li>`).join('')}</ul>` : ''}
             ${!section.startHere ? projectProofStrip(section) : ''}
-            ${section.startHere ? `<div class="portal-feature"><div><p class="eyebrow">Frankston made. Independently built.</p><h2>Pick a world.<br>Make yourself at home.</h2><p>Art to get lost in. Music to get loud with. Games to master. Tools to grow with.</p><div class="portal-doors"><a href="#games">Play the arcade →</a><a href="#visual-worlds">Explore the art →</a><a href="gov.html">For teachers →</a></div></div>${picture('01_auralia/auralia_cosmic_poster_v1.png', 'Auralia: black birds, butterflies and gold celestial ornament', { eager: true, sizes: '(max-width: 760px) 100vw, 40vw' })}</div>` : ''}
+            ${section.startHere ? `<div class="portal-feature frankston-front-door"><div><p class="eyebrow">Live now · Project Walk · Frankston</p><h2>Frankston: The Other Side</h2><p>Walk central Frankston from the waterfront to the station in a 3D map from Blue $nake Studio. Write Frankston off. Frankston writes back.</p><div class="portal-doors"><a href="frankston-the-other-side/">Open the walk →</a><a href="https://frankston-the-other-side.vercel.app/" target="_blank" rel="noopener">Play now ↗</a><a href="#games">Play the arcade →</a><a href="#visual-worlds">Explore the art →</a><a href="gov.html">For teachers →</a></div></div>${picture('25_frankston_other_side/frankston-the-other-side-waterfront.png', 'Frankston: The Other Side — a 3D walk of the Frankston waterfront', { eager: true, sizes: '(max-width: 760px) 100vw, 46vw' })}</div>` : ''}
+            ${section.startHere ? `<div class="portal-feature"><div><p class="eyebrow">Frankston made. Independently built.</p><h2>Pick a world.<br>Make yourself at home.</h2><p>Art to get lost in. Music to get loud with. Games to master. Tools to grow with.</p><div class="portal-doors"><a href="#frankston-the-other-side">Walk Frankston →</a><a href="#games">Play the arcade →</a><a href="#visual-worlds">Explore the art →</a><a href="gov.html">For teachers →</a></div></div>${picture('01_auralia/auralia_cosmic_poster_v1.png', 'Auralia: black birds, butterflies and gold celestial ornament', { eager: true, sizes: '(max-width: 760px) 100vw, 40vw' })}</div>` : ''}
             ${section.startHere && componentHtml.worldMap ? `<div id="worlds">${componentHtml.worldMap}</div>` : ''}
             ${section.startHere ? startHereAudience() : ''}
             ${section.startHere ? featuredProjectsGrid() : ''}
@@ -807,8 +814,8 @@
     const groups = [
       ['Welcome', ['start-here', 'moss-man']],
       ['Art & sound', ['visual-worlds', 'black-wing-crew', 'krsnapaksi', 'i-ran-lego', 'old-vic-state']],
-      ['Play & learn', ['games', 'stomps', 'meta-pet', 'teacher-tools', 'moss60']],
-      ['Place & ideas', ['frankston-fuji', 'frankston-2035', 'black-omen-waahn', 'print-street-pack']]
+      ['Play & learn', ['games', 'frankston-the-other-side', 'stomps', 'meta-pet', 'teacher-tools', 'moss60']],
+      ['Place & ideas', ['frankston-fuji', 'black-omen-waahn', 'print-street-pack']]
     ];
     const used = new Set();
     const ordered = [];

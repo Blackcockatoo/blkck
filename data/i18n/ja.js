@@ -88,6 +88,7 @@
    "ctaListen": "Signal Radio を聴く",
    "ctaStore": "プリントを見る",
    "ctaMetaPet": "Meta-Pet を試す",
+   "ctaWalk": "Frankston: The Other Side を歩く",
    "featured": "注目の世界",
    "fullPortal": "スタジオのすべてを見る（英語ポータル）→"
   },
@@ -160,11 +161,11 @@
   "black-omen-waahn": "文化への敬意から始める、Black Omen のリサーチマップ。",
   "moss60": "目で見る数学。60分割の幾何学とグリフ。",
   "print-street-pack": "QR ステッカー、紋章、街に貼るポスター。",
-  "games": "MOSS STOMPER、Monkey Invaders、Bubble Hex ほか。",
+  "games": "MOSS STOMPER、Frankston: The Other Side、Monkey Invaders、Bubble Hex ほか。",
+  "frankston-the-other-side": "ウォーターフロントから駅まで、フランクストン中心部を3Dマップで歩く。",
   "stomps": "STOMPS — 映像で描くフランクストンの人物。",
   "meta-pet": "端末の中で完結する、教室のための相棒。",
-  "teacher-tools": "印刷してすぐ使える、教室向けテンプレート。",
-  "frankston-2035": "フランクストンの未来を描く、地域のための作品。"
+  "teacher-tools": "印刷してすぐ使える、教室向けテンプレート。"
  },
  "sections": {
   "start-here": {
@@ -176,6 +177,7 @@
    "pageTitle": "The Moss Man / Blue $nake Studio — アート、音楽、Meta-Pet、Moss 60",
    "pageDescription": "オーストラリア・フランクストン発。アート、音楽、Meta-Pet、Moss 60、先生のためのツール。",
    "links": [
+    "Frankston: The Other Side を歩く",
     "Auralia 無料スマホテーマ",
     "Meta-Pet を試す",
     "先生向けパックをダウンロード",
@@ -312,22 +314,22 @@
     "スタジオにメール"
    ]
   },
-  "frankston-2035": {
-   "label": "Frankston 2035",
-   "eyebrow": "地域の未来を描く作品 · 市民の想像力",
-   "title": "目に見えて、役に立つ未来のフランクストン。",
-   "statement": "Frankston 2035 は、Blue $nake Studio の地域向けの活動をひとつにまとめたプロジェクトです。子どもに安全なツール、地域のアート、学校への道筋、公開された実績、そして市民の想像力。",
-   "pageTitle": "Frankston 2035 — 地域の未来を描く作品 · Blue $nake Studio",
-   "pageDescription": "Frankston 2035 は、フランクストンの学校、自治体、図書館、地域の協力者に向けた Blue $nake Studio の未来構想作品です。",
+  "frankston-the-other-side": {
+   "label": "Frankston: The Other Side",
+   "eyebrow": "Project Walk · 3Dマップ · オーストラリア・フランクストン",
+   "title": "フランクストンの、もうひとつの側を歩く。",
+   "statement": "Frankston: The Other Side は、Blue $nake Studio の Project Walk です。ウォーターフロントから駅まで、フランクストン中心部を3Dマップで歩けます。Write Frankston off. Frankston writes back.",
+   "pageTitle": "Frankston: The Other Side — Project Walk · Blue $nake Studio",
+   "pageDescription": "Blue $nake Studio の3Dマップで、ウォーターフロントから駅までフランクストン中心部を歩く。",
    "details": [
-    "フランクストンに焦点を当てたワークショップ案、自治体や学校への提案、パブリックアートのメモ、地域向けの実績のための部門です。",
-    "自治体の公式計画や政策ではなく、創作のアーカイブであり招待状として位置づけています。",
-    "地元に根ざし、実用的で、未来を向いていること。アート、教育、安全なテクノロジーを目に見えるかたちにした Frankston 2035。"
+    "ウォーターフロントから駅まで、フランクストン中心部を歩きます。街をドラッグして見回し、スティック、キーボード、または一人称視点で移動できます。",
+    "地図は OpenStreetMap、Overture Maps の建物データ、Geoscience Australia の地形を使っています。同じウォークの中に Gull Run、スケートパーク、Countdown のアーケードとピンボールがあります。",
+    "Write Frankston off. Frankston writes back. これはスタジオがつくった歩けるフランクストンであり、自治体の公式地図でも観光案内でもありません。"
    ],
    "links": [
-    "Frankston 2035 を開く",
-    "自治体・学校の方へ",
-    "B$S プルーフウォール"
+    "Frankston: The Other Side をプレイ",
+    "地図データとクレジット",
+    "スタジオのゲーム"
    ]
   },
   "black-omen-waahn": {
@@ -455,9 +457,10 @@
    "eyebrow": "遊ぶ · 探る · インタラクティブ",
    "title": "スタジオ生まれのゲーム。",
    "statement": "Blue $nake Studio の遊べるゲームとインタラクティブなエンジン。アート、音楽、学習ツールと同じ神話の宇宙でつくられています。単独のアーケード作品もポータルのゲームと並んで公開中です。",
-   "pageTitle": "ゲーム — MOSS STOMPER、Monkey Invaders、Bubble Hex、Word Cube · Blue $nake Studio",
-   "pageDescription": "MOSS STOMPER、Monkey Invaders、Bubble Hex、B$S Six-Face Word Cube、Magic Rubix Cube、Moss 60 Oracle Warden。ブラウザで遊べる Blue $nake Studio のゲーム。",
+   "pageTitle": "ゲーム — Frankston: The Other Side、MOSS STOMPER、Monkey Invaders、Bubble Hex · Blue $nake Studio",
+   "pageDescription": "Frankston: The Other Side、MOSS STOMPER、Monkey Invaders、Bubble Hex、B$S Six-Face Word Cube、Memory Cube、Moss 60 Oracle Warden。ブラウザで遊べる Blue $nake Studio のゲーム。",
    "details": [
+    "Frankston: The Other Side — ウォーターフロントから駅まで、フランクストン中心部を3Dマップで歩く。Write Frankston off. Frankston writes back.",
     "MOSS STOMPER — 3つのボタンで刻むフランクストンのステップ。The Long Way Home を大股で、踏み鳴らし、決めながら進もう。FLOW を溜めて必殺コンボを決めれば、音楽が応えてくれる。",
     "Monkey Invaders は2つの筐体で稼働中。Twin Signal 版と、難易度・パワーアップ・ボス戦を備えた新しい Fruitkind 版。",
     "Bubble Hex — 追いかけてくるものを泡に閉じ込めて、はじけさせよう。ゴシックな風景の中に、部屋、地図、年代記が広がる。",
@@ -466,6 +469,7 @@
     "スタジオのパターンの仕組みをゲームにする試みは、まだまだ続きます。"
    ],
    "links": [
+    "Frankston: The Other Side",
     "MOSS STOMPER — Neon Strut",
     "Monkey Invaders — Twin Signal",
     "STOMPZ — Such Is Life",
@@ -515,6 +519,12 @@
    "音楽を、文化交流、言葉の練習、学校や地域との交流に役立てます。",
    "Frankston → Fuji のリンク、歌詞シートの方針、太鼓とリズムの学びのアイデア、バイリンガルの練習ルート。",
    "自治体、学校、姉妹都市の関係者向けに、わかりやすい1枚の説明を用意する。"
+  ],
+  "frankston-the-other-side": [
+   "Blue $nake Studio の Project Walk。ウォーターフロントから駅まで、フランクストン中心部の3Dマップ。",
+   "スローガンではなく、歩ける場所としてフランクストンを画面に出します。Write Frankston off. Frankston writes back.",
+   "公開中の3Dウォーク、Gull Run のスタンプ、スケートパーク、Countdown のアーケードとピンボール。地図データは OpenStreetMap、Overture Maps、Geoscience Australia。",
+   "ウォークを開き、ウォーターフロントをたどり、スケートパークか Countdown へ進む。"
   ],
   "black-omen-waahn": [
    "Black Omen / Waahn のための、ブヌロングの土地におけるブーンウルング語の調査（進行中のリサーチとして）。",
@@ -628,6 +638,7 @@
   "bss-pattern-architects-poster": "暗い背景に金の S ロゴとスタジオの銘文。Pattern Architects——スタジオの制作姿勢を視覚化したもの。",
   "bss-cockatoo-silhouette-mandala": "枝にとまるキイロオクロオウムの黒いシルエット、背後に装飾的な曼荼羅と花の渦。ミニマルで上品。サイトの背景やブランド要素に。",
   "frankston-writes-back": "金と真夜中の色で描いた、フランクストンのための市民ポスター。月の金をまとった女性が、夜のフランクストン桟橋の上で黒いオウムととぐろを巻く蛇を抱き、バンクシア、蝶、B$S の紋章が縁取ります。ポスターの言葉は英語のまま：“Write Frankston off. Frankston writes back.”（フランクストンを見限るな。フランクストンは書き返す。）",
+  "frankston-the-other-side-waterfront": "Frankston: The Other Side（Blue $nake Studio の Project Walk）の画面。低いポリゴンの人物がフランクストンのウォーターフロントの道に立ち、芝生、木々、湾を見ている。操作スティックとミニマップも写っている。",
   "bwc-lucy-crest-poster": "Black Wing Crew の紋章ポスター。金の双頭の蛇と黒い翼が B$S / Blue $nake Studio のマークを戴き、その下にクルーのジャケットを着た Lucy。両脇の旗には “Create · Build · Code · Paint · Play” と “People · Culture · Art · Game · Community ∞”（創る・組む・書く・描く・遊ぶ／人・文化・アート・ゲーム・コミュニティ）。",
   "black-wing-cosmic-singing": "海辺の岩の上で歌うキイロオクロオウム。音符が銀河といくつもの月へ舞い上がり、金色の朝日の中、群れが飛び立つ。B$S の音楽のすべてが一枚に。",
   "neon-venom-cyberpunk-poster": "緑にしたたる蛇、サイバーパンクの街、日本語の「毒」の文字。配信へまっすぐ誘うストリートポスター。",

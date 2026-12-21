@@ -44,8 +44,15 @@ http://blkck2.com/* https://blkck2.com/:splat 301!
 /start /start.html 301
 /start-here /start-here.html 301
 /proof-wall /proof-wall.html 301
-/frankston-2035 /frankston-2035.html 301
-/2035 /frankston-2035.html 301
+/frankston-2035 /frankston-the-other-side/ 301
+/frankston-2035.html /frankston-the-other-side/ 301
+/2035 /frankston-the-other-side/ 301
+/ja/frankston-2035 /ja/frankston-the-other-side/ 301
+/ja/frankston-2035/ /ja/frankston-the-other-side/ 301
+/hi/frankston-2035 /hi/frankston-the-other-side/ 301
+/hi/frankston-2035/ /hi/frankston-the-other-side/ 301
+/frankston-the-other-side /frankston-the-other-side/ 301
+/other-side https://frankston-the-other-side.vercel.app/ 302
 /press-kit /press-kit.html 301
 /privacy-policy /privacy-policy.html 301
 /print /print.html 301

@@ -404,8 +404,8 @@ ${scripts}
 
 /* ── localized home + store ────────────────────────────────────────── */
 const FEATURED = {
-  ja: ['old-vic-state', 'frankston-fuji', 'black-wing-crew', 'meta-pet', 'visual-worlds', 'games'],
-  hi: ['old-vic-state', 'krsnapaksi', 'black-wing-crew', 'meta-pet', 'visual-worlds', 'games']
+  ja: ['frankston-the-other-side', 'old-vic-state', 'frankston-fuji', 'black-wing-crew', 'meta-pet', 'games'],
+  hi: ['frankston-the-other-side', 'old-vic-state', 'krsnapaksi', 'black-wing-crew', 'meta-pet', 'games']
 };
 function homePage(lang) {
   const u = UI[lang];
@@ -429,7 +429,8 @@ ${topbar(`/${lang}/`, lang, HOME_ALTS)}
       <p class="bss-statement">${esc(h.lead)}</p>
       <p>${esc(h.body)}</p>
       <ul class="bss-links">
-        <li><a class="bss-btn is-primary" href="#worlds">${esc(h.ctaWorlds)} →</a></li>
+        <li><a class="bss-btn is-primary" href="/${lang}/frankston-the-other-side/">${esc(h.ctaWalk || 'Frankston: The Other Side')} →</a></li>
+        <li><a class="bss-btn" href="#worlds">${esc(h.ctaWorlds)} →</a></li>
         <li><a class="bss-btn" href="#radio-home-heading">${esc(h.ctaListen)} →</a></li>
         <li><a class="bss-btn" href="/${lang}/meta-pet/">${esc(h.ctaMetaPet)} →</a></li>
         <li><a class="bss-btn" href="/${lang}/store/">${esc(h.ctaStore)} →</a></li>
@@ -597,7 +598,7 @@ for (const w of existing) decorateExisting(w.href.slice(1), { world: w.slug, sha
 decorateExisting('store.html', { shareKey: 'store', store: true, alts: STORE_ALTS });
 
 // Responsive <picture> markup for the hand-written pages that show artwork.
-for (const file of ['store.html', 'stomps.html', 'krsnapaksi-chant.html', 'frankston-2035.html', 'black-wing-crew.html']) {
+for (const file of ['store.html', 'stomps.html', 'krsnapaksi-chant.html', 'black-wing-crew.html']) {
   const full = path.join(ROOT, file);
   const html = readFileSync(full, 'utf8');
   const out = html.replace(/<img\b([^>]*?)\bsrc="([^"]+)"([^>]*)>/g, (tag, pre, src, post) => {
@@ -630,7 +631,7 @@ for (const file of ['store.html', 'stomps.html', 'krsnapaksi-chant.html', 'frank
 }
 
 // Sitemap: home, generated worlds, every public root page, and key sub-pages.
-const exclude = new Set(['404.html', 'site-health.html', 'index.html', 'i-ran-lego.html']);
+const exclude = new Set(['404.html', 'site-health.html', 'index.html', 'i-ran-lego.html', 'frankston-2035.html']);
 const rootPages = readdirSync(ROOT).filter((f) => f.endsWith('.html') && !exclude.has(f)).sort();
 const subPages = ['auralia/', 'i-ran-lego/', 'documents/oss-734g-known-unknowns-register.html', 'apps/moss60-oracle-warden.html', 'apps/bs-word-cube.html',
   ...readdirSync(path.join(ROOT, 'downloads')).filter((f) => f.endsWith('.html')).sort().map((f) => 'downloads/' + f)];
