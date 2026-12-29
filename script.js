@@ -140,6 +140,12 @@
       ['Exists already', 'Live 3D walk, Gull Run stamps, skatepark, Countdown arcade and pinball, plus OpenStreetMap, Overture Maps and Geoscience Australia data.'],
       ['Next move', 'Open the walk, follow the waterfront, then step into the skatepark or Countdown.']
     ],
+    'living-year-2027': [
+      ['What it is', 'An illustrated Frankston almanac by Blue $nake Studios: eight calendar editions, a local sky model, civic papers, word squares and a geometry workbook.'],
+      ['Why it matters', 'It keeps a year of Frankston sky, seasons and civic memory in one printable collection, with classroom pages that sit beside Meta-Pet and Moss 60.'],
+      ['Exists already', 'Eight calendar editions, a Frankston sky model, the Old Vic State Goldfields Edition, 75 word squares, a MOSS60 geometry workbook and 11 free A4 PDFs.'],
+      ['Next move', 'Open the almanac, choose an edition, then print an A4 PDF or follow The Young Observer into Meta-Pet.']
+    ],
     'print-street-pack': [
       ['What it is', 'The physical deployment branch for posters, stickers, QR codes, cards and cutout packs.'],
       ['Why it matters', 'It makes B$S leave the screen and become something people can hold, scan and share.'],
@@ -515,7 +521,7 @@
     const layers = [
       {
         label: 'Proof layer — live tools, music and public work',
-        slugs: ['visual-worlds', 'black-wing-crew', 'frankston-fuji', 'frankston-the-other-side', 'meta-pet', 'teacher-tools', 'print-street-pack', 'games']
+        slugs: ['visual-worlds', 'black-wing-crew', 'frankston-fuji', 'frankston-the-other-side', 'meta-pet', 'teacher-tools', 'living-year-2027', 'print-street-pack', 'games']
       },
       {
         label: 'Lore layer — mythology, symbolic systems and research',
@@ -814,7 +820,7 @@
     const groups = [
       ['Welcome', ['start-here', 'moss-man']],
       ['Art & sound', ['visual-worlds', 'black-wing-crew', 'krsnapaksi', 'i-ran-lego', 'old-vic-state']],
-      ['Play & learn', ['games', 'frankston-the-other-side', 'stomps', 'meta-pet', 'teacher-tools', 'moss60']],
+      ['Play & learn', ['games', 'frankston-the-other-side', 'stomps', 'meta-pet', 'teacher-tools', 'living-year-2027', 'moss60']],
       ['Place & ideas', ['frankston-fuji', 'black-omen-waahn', 'print-street-pack']]
     ];
     const used = new Set();

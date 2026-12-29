@@ -165,7 +165,8 @@
   "frankston-the-other-side": "ウォーターフロントから駅まで、フランクストン中心部を3Dマップで歩く。",
   "stomps": "STOMPS — 映像で描くフランクストンの人物。",
   "meta-pet": "端末の中で完結する、教室のための相棒。",
-  "teacher-tools": "印刷してすぐ使える、教室向けテンプレート。"
+  "teacher-tools": "印刷してすぐ使える、教室向けテンプレート。",
+  "living-year-2027": "フランクストンの図解年鑑。空、季節、市民の記憶。"
  },
  "sections": {
   "start-here": {
@@ -294,7 +295,8 @@
    "links": [
     "Black Wing Crew で聴く",
     "Butterfly Symmetry を読む",
-    "Victorian Lullaby を読む"
+    "Victorian Lullaby を読む",
+    "Old Vic State Goldfields Edition"
    ]
   },
   "frankston-fuji": {
@@ -329,7 +331,8 @@
    "links": [
     "Frankston: The Other Side をプレイ",
     "地図データとクレジット",
-    "スタジオのゲーム"
+    "スタジオのゲーム",
+    "The Living Year 2027"
    ]
   },
   "black-omen-waahn": {
@@ -369,6 +372,7 @@
     "Meta-Pet の詳しいページ",
     "Meta-Pet 試験導入校",
     "先生向けツール",
+    "The Young Observer",
     "スタジオにメール"
    ]
   },
@@ -391,7 +395,28 @@
     "デジタル DNA を探る",
     "Oracle Warden",
     "Meta-Pet とつなぐ",
+    "MOSS60 幾何ワークブック",
     "デモを依頼する"
+   ]
+  },
+  "living-year-2027": {
+   "label": "The Living Year 2027",
+   "eyebrow": "図解年鑑 · フランクストン · 2027",
+   "title": "空と季節と、市民の記憶の一年。",
+   "statement": "The Living Year 2027 は、Blue $nake Studios によるフランクストンの図解年鑑です。8種の暦、この海岸のために計算した天空モデル、Old Vic State の Goldfields 便箋、ワードスクエア、そして MOSS60 の幾何ワークブック。",
+   "pageTitle": "The Living Year 2027 — フランクストンの図解年鑑 · Blue $nake Studio",
+   "pageDescription": "Blue $nake Studios によるフランクストンの図解年鑑。8種の暦、土地の天空モデル、Old Vic State Goldfields の便箋、75のワードスクエア、MOSS60 の幾何ワークブック、無料の A4 PDF 11点。",
+   "details": [
+    "暦は8種。The Living Country、The Lunar Ledger、The Cultivator、The Celestial Wheel、The Scholar、The Vedic Almanac、The Young Observer、The Statesman。",
+    "毎日の年鑑と観測ページは、フランクストン向けに計算した天空モデルを使います。The Young Observer には MetaPet のぬりえと野外の活動があります。",
+    "市民のコレクションには Old Vic State Goldfields Edition、75のワードスクエア、MOSS60 を含む幾何ワークブックがあります。無料の A4 カラー PDF が11点、印刷できます。"
+   ],
+   "links": [
+    "The Living Year 2027 を開く",
+    "Frankston: The Other Side",
+    "Old Vic State",
+    "Meta-Pet",
+    "Moss 60"
    ]
   },
   "teacher-tools": {
@@ -550,6 +575,12 @@
    "Teacher's Secret Cheatsheet、Meta-Pet 試験導入校、先生向け資料の構成、印刷パックの計画。",
    "すぐ押せるボタンとダウンロードできるシートを備えた、落ち着いた Teacher Tools のトップページをつくる。"
   ],
+  "living-year-2027": [
+   "Blue $nake Studios によるフランクストンの図解年鑑。8種の暦、土地の天空モデル、市民の便箋、ワードスクエア、幾何ワークブック。",
+   "フランクストンの空、季節、市民の記憶を、印刷できるひとつのコレクションにまとめます。教室向けのページは Meta-Pet と Moss 60 のそばに置けます。",
+   "8種の暦、フランクストンの天空モデル、Old Vic State Goldfields Edition、75のワードスクエア、MOSS60 の幾何ワークブック、無料の A4 PDF 11点。",
+   "年鑑を開き、版を選び、A4 PDF を印刷するか、The Young Observer から Meta-Pet へ進む。"
+  ],
   "print-street-pack": [
    "ポスター、ステッカー、QR コード、カード、切り抜きパックのための、物理的な展開部門。",
    "B$S を画面の外へ連れ出し、手に取って、スキャンして、分け合えるものにします。",
@@ -639,6 +670,13 @@
   "bss-cockatoo-silhouette-mandala": "枝にとまるキイロオクロオウムの黒いシルエット、背後に装飾的な曼荼羅と花の渦。ミニマルで上品。サイトの背景やブランド要素に。",
   "frankston-writes-back": "金と真夜中の色で描いた、フランクストンのための市民ポスター。月の金をまとった女性が、夜のフランクストン桟橋の上で黒いオウムととぐろを巻く蛇を抱き、バンクシア、蝶、B$S の紋章が縁取ります。ポスターの言葉は英語のまま：“Write Frankston off. Frankston writes back.”（フランクストンを見限るな。フランクストンは書き返す。）",
   "frankston-the-other-side-waterfront": "Frankston: The Other Side（Blue $nake Studio の Project Walk）の画面。低いポリゴンの人物がフランクストンのウォーターフロントの道に立ち、芝生、木々、湾を見ている。操作スティックとミニマップも写っている。",
+  "living-year-frankston-coast": "The Living Year 2027 の図版。二羽のキイロオクロオウムがフランクストンの浜と湾の上を飛び、バンクシア、海岸の低木、金と紺の縁取りに囲まれている。",
+  "living-year-celestial-wheel": "The Celestial Wheel の表紙図。金糸の紺の衣をまとった女性が渾天儀を抱え、肩に黒いオウム、星図のまわりに青い蛇。",
+  "living-year-young-observer": "The Young Observer のぬりえ図。丸い縞模様の生きものが菜園で虫めがねをのぞき、蝶、苗、イーゼル、枝のオウムが並ぶ。",
+  "living-year-cultivator": "The Cultivator の表紙図。野菜、バンクシア、三日月を巻く蛇の上に黒いオウムがとまっている。",
+  "living-year-old-vic-proclamation": "The Living Year の Goldfields Edition 便箋。冠を戴いた黒いオウムとサファイアの蛇の下に OLD VIC STATE と TO THE PEOPLE OF VICTORIA。書くための余白がある。",
+  "living-year-geometry-moss60": "Living Year の幾何ワークブックの一頁。MOSS60 の数字の環の中に、BLACK、LIBRA、ABLER、CREAM、KARMA と読める5×5のワードスクエア。",
+  "living-year-orrery": "青い蛇が環になり、金の渾天儀と太陽を囲む。星空に惑星が並ぶ。",
   "bwc-lucy-crest-poster": "Black Wing Crew の紋章ポスター。金の双頭の蛇と黒い翼が B$S / Blue $nake Studio のマークを戴き、その下にクルーのジャケットを着た Lucy。両脇の旗には “Create · Build · Code · Paint · Play” と “People · Culture · Art · Game · Community ∞”（創る・組む・書く・描く・遊ぶ／人・文化・アート・ゲーム・コミュニティ）。",
   "black-wing-cosmic-singing": "海辺の岩の上で歌うキイロオクロオウム。音符が銀河といくつもの月へ舞い上がり、金色の朝日の中、群れが飛び立つ。B$S の音楽のすべてが一枚に。",
   "neon-venom-cyberpunk-poster": "緑にしたたる蛇、サイバーパンクの街、日本語の「毒」の文字。配信へまっすぐ誘うストリートポスター。",

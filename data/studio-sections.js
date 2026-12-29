@@ -155,7 +155,8 @@ window.BSS_STUDIO_SECTIONS = [
     links: [
       { label: 'Listen on Black Wing Crew', href: 'https://blackwingcrew.netlify.app/', className: 'album-link' },
       { label: 'Read Butterfly Symmetry', href: 'documents/butterfly-symmetry-final-loop.pdf' },
-      { label: 'Read the Victorian Lullaby', href: 'documents/victorian-statesman-recursive-lullaby.pdf' }
+      { label: 'Read the Victorian Lullaby', href: 'documents/victorian-statesman-recursive-lullaby.pdf' },
+      { label: 'Old Vic State Goldfields Edition', href: 'living-year-2027/', sub: 'Civic writing papers and satire in The Living Year 2027.' }
     ],
     featuredIds: ['old-vic-collective-cultural-defence', 'old-vic-command-cycle', 'old-vic-ledger-city', 'old-vic-butterfly-triptych', 'old-vic-ledger-witness', 'old-vic-state-campaign']
   },
@@ -196,7 +197,8 @@ window.BSS_STUDIO_SECTIONS = [
     links: [
       { label: 'Play Frankston: The Other Side', href: 'https://frankston-the-other-side.vercel.app/', className: 'game-link', sub: 'Open the live 3D walk. No login.' },
       { label: 'Map data and credits', href: 'https://frankston-the-other-side.vercel.app/credits.html' },
-      { label: 'Games from the studio', href: 'games/' }
+      { label: 'Games from the studio', href: 'games/' },
+      { label: 'The Living Year 2027', href: 'living-year-2027/', sub: 'Illustrated Frankston almanac: sky, seasons and civic memory.' }
     ],
     featuredIds: ['frankston-the-other-side-waterfront', 'frankston-writes-back']
   },
@@ -242,6 +244,7 @@ window.BSS_STUDIO_SECTIONS = [
       { label: 'Full Meta-Pet page', href: 'meta-pet.html', className: 'album-link' },
       { label: 'Meta-Pet Pilot School', href: 'https://www.metapet.school/teachers/pilot' },
       { label: 'Teacher Tools', href: 'teacher-tools.html' },
+      { label: 'The Young Observer', href: 'living-year-2027/', sub: 'MetaPet colouring and field activities in The Living Year 2027.' },
       { label: 'Email studio', href: 'mailto:bluesssnakestudio@gmail.com' }
     ],
     featuredIds: ['meta-pet-kid-with-feather', 'meta-pet-process-overview', 'meta-pet-no-login', 'meta-pet-one-more-app', 'meta-pet-digital-genomes', 'meta-pet-companion-portrait', 'meta-pet-neon-ornament']
@@ -268,6 +271,7 @@ window.BSS_STUDIO_SECTIONS = [
       { label: 'Explore Digital DNA', href: 'https://www.bluesnakestudios.com/digital-dna', className: 'album-link' },
       { label: 'Oracle Warden', href: 'apps/moss60-oracle-warden.html', className: 'game-link' },
       { label: 'Connect to Meta-Pet', href: '#meta-pet' },
+      { label: 'MOSS60 geometry workbook', href: 'living-year-2027/', sub: 'The Living Year 2027 workbook with MOSS60, Fibonacci and Lucas numbers.' },
       { label: 'Contact for demo', href: 'mailto:bluesssnakestudio@gmail.com' }
     ]
   },
@@ -295,6 +299,29 @@ window.BSS_STUDIO_SECTIONS = [
       { label: 'Email B$S', href: 'mailto:bluesssnakestudio@gmail.com' }
     ],
     featuredIds: ['teacher-one-device-flow', 'teacher-transition-flow', 'meta-pet-no-login', 'meta-pet-process-overview', 'moss60-geometry-linework']
+  },
+  {
+    slug: 'living-year-2027',
+    status: 'Live',
+    label: 'The Living Year 2027',
+    eyebrow: 'Illustrated almanac · Frankston · 2027',
+    title: 'A year of sky, seasons and civic memory.',
+    statement: 'The Living Year 2027 is an illustrated Frankston almanac by Blue $nake Studios: eight calendar editions, a sky model calculated for this coast, Old Vic State Goldfields papers, word squares and a MOSS60 geometry workbook.',
+    pageTitle: 'The Living Year 2027 — Illustrated Frankston Almanac · Blue $nake Studio',
+    pageDescription: 'An illustrated Frankston almanac by Blue $nake Studios. Eight calendar editions, a local sky model, Old Vic State Goldfields papers, 75 word squares, a MOSS60 geometry workbook and 11 free A4 PDFs.',
+    details: [
+      'Eight calendar editions: The Living Country, The Lunar Ledger, The Cultivator, The Celestial Wheel, The Scholar, The Vedic Almanac, The Young Observer and The Statesman.',
+      'The daily almanac and observatory use a sky model calculated for Frankston. The Young Observer edition offers MetaPet colouring and field activities.',
+      'The civic collection includes the Old Vic State Goldfields Edition, 75 word squares and a geometry workbook with MOSS60. Eleven free A4 colour PDFs are ready to print.'
+    ],
+    links: [
+      { label: 'Open The Living Year 2027', href: 'https://living-year-frankston-2027.themossman.chatgpt.site/', className: 'album-link', sub: 'Almanac, editions and free A4 PDFs.' },
+      { label: 'Frankston: The Other Side', href: 'frankston-the-other-side/' },
+      { label: 'Old Vic State', href: 'old-vic-state/' },
+      { label: 'Meta-Pet', href: 'meta-pet.html' },
+      { label: 'Moss 60', href: 'moss60/' }
+    ],
+    featuredIds: ['living-year-frankston-coast', 'living-year-celestial-wheel', 'living-year-young-observer', 'living-year-cultivator', 'living-year-old-vic-proclamation', 'living-year-geometry-moss60', 'living-year-orrery']
   },
   {
     slug: 'print-street-pack',

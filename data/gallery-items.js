@@ -1590,4 +1590,88 @@ window.BSS_GALLERY_ITEMS = [
     image: '03_black_wing_crew/bss-black-wing-crew-lucy.jpg',
     tags: ['Black Wing Crew', 'Lucy', 'crest', 'serpent', 'black wings', 'B$S'],
     description: 'The Black Wing Crew crest poster: twin gold serpents and black wings crown the B$S / Blue $nake Studio mark above Lucy in the crew jacket, between banners reading “Create · Build · Code · Paint · Play” and “People · Culture · Art · Game · Community ∞”.'
+  },
+  {
+    id: 'living-year-frankston-coast',
+    title: 'The Living Year — Frankston Coast',
+    series: 'The Living Year',
+    medium: 'Illustrated plate',
+    type: 'Almanac artwork',
+    year: '2027',
+    poster: true,
+    image: '26_living_year/living-year-frankston-coast.jpg',
+    tags: ['The Living Year', 'Frankston', 'black cockatoo', 'coast', 'banksia', 'B$S'],
+    description: 'An illustrated plate from The Living Year 2027: two yellow-tailed black cockatoos fly over the Frankston beach and bay, framed by banksia, coastal scrub and a gold-and-navy border.'
+  },
+  {
+    id: 'living-year-celestial-wheel',
+    title: 'The Living Year — The Celestial Wheel',
+    series: 'The Living Year',
+    medium: 'Illustrated plate',
+    type: 'Almanac artwork',
+    year: '2027',
+    poster: true,
+    image: '26_living_year/living-year-celestial-wheel.jpg',
+    tags: ['The Living Year', 'sky', 'cockatoo', 'serpent', 'armillary', 'B$S'],
+    description: 'Cover plate for The Celestial Wheel: a woman in a gold-embroidered navy robe holds an armillary sphere, a black cockatoo on her shoulder, a blue serpent coiled around a star chart.'
+  },
+  {
+    id: 'living-year-young-observer',
+    title: 'The Living Year — The Young Observer',
+    series: 'The Living Year',
+    medium: 'Colouring plate',
+    type: 'Almanac artwork',
+    year: '2027',
+    poster: true,
+    image: '26_living_year/living-year-young-observer.jpg',
+    tags: ['The Living Year', 'MetaPet', 'colouring', 'Young Observer', 'B$S'],
+    description: 'A Young Observer colouring plate: a round striped creature looks through a magnifying glass in a garden bed, with a butterfly, seedlings, an easel and a cockatoo on a branch.'
+  },
+  {
+    id: 'living-year-cultivator',
+    title: 'The Living Year — The Cultivator',
+    series: 'The Living Year',
+    medium: 'Illustrated plate',
+    type: 'Almanac artwork',
+    year: '2027',
+    poster: true,
+    image: '26_living_year/living-year-cultivator.jpg',
+    tags: ['The Living Year', 'garden', 'cockatoo', 'serpent', 'moon', 'B$S'],
+    description: 'Cover plate for The Cultivator: a black cockatoo perched above garden vegetables, banksia and a coiled serpent around a crescent moon.'
+  },
+  {
+    id: 'living-year-old-vic-proclamation',
+    title: 'Old Vic State — The Proclamation',
+    series: 'The Living Year',
+    medium: 'Civic stationery',
+    type: 'Goldfields Edition',
+    year: '2027',
+    poster: true,
+    image: '26_living_year/living-year-old-vic-proclamation.jpg',
+    tags: ['The Living Year', 'Old Vic State', 'Goldfields', 'proclamation', 'B$S'],
+    description: 'Goldfields Edition writing paper from The Living Year: crowned black cockatoos and a sapphire serpent above the words OLD VIC STATE and TO THE PEOPLE OF VICTORIA, with a blank field for writing.'
+  },
+  {
+    id: 'living-year-geometry-moss60',
+    title: 'The Living Year — MOSS60 Geometry',
+    series: 'The Living Year',
+    medium: 'Workbook page',
+    type: 'Geometry workbook',
+    year: '2027',
+    poster: true,
+    image: '26_living_year/living-year-geometry-moss60.jpg',
+    tags: ['The Living Year', 'MOSS60', 'geometry', 'word square', 'B$S'],
+    description: 'A page from the Living Year geometry workbook: a MOSS60 ring of digits around a five-by-five word square reading BLACK, LIBRA, ABLER, CREAM, KARMA.'
+  },
+  {
+    id: 'living-year-orrery',
+    title: 'The Living Year — Orrery',
+    series: 'The Living Year',
+    medium: 'Illustrated plate',
+    type: 'Almanac artwork',
+    year: '2027',
+    poster: true,
+    image: '26_living_year/living-year-orrery.jpg',
+    tags: ['The Living Year', 'sky', 'orrery', 'serpent', 'B$S'],
+    description: 'A blue serpent coiled into a ring around a gold armillary sphere and sun, with planets set against a star field.'
   }];

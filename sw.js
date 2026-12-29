@@ -1,5 +1,5 @@
 // Bump when precached portal files change.
-const CACHE_NAME = 'moss-tree-v36';
+const CACHE_NAME = 'moss-tree-v37';
 
 const APP_SHELL = [
   './',
@@ -52,6 +52,7 @@ const APP_SHELL = [
   './relic-vault/relic.js',
   './relic-vault/crypt.webp',
   './frankston-the-other-side/',
+  './living-year-2027/',
   './packs.html',
   './store.html',
   './privacy-policy.html',

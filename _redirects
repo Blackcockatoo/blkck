@@ -52,6 +52,8 @@ http://blkck2.com/* https://blkck2.com/:splat 301!
 /hi/frankston-2035 /hi/frankston-the-other-side/ 301
 /hi/frankston-2035/ /hi/frankston-the-other-side/ 301
 /frankston-the-other-side /frankston-the-other-side/ 301
+/living-year /living-year-2027/ 301
+/living-year-2027 /living-year-2027/ 301
 /other-side https://frankston-the-other-side.vercel.app/ 302
 /press-kit /press-kit.html 301
 /privacy-policy /privacy-policy.html 301

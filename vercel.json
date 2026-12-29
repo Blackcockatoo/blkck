@@ -158,6 +158,16 @@
       "permanent": true
     },
     {
+      "source": "/living-year",
+      "destination": "/living-year-2027/",
+      "permanent": true
+    },
+    {
+      "source": "/living-year-2027",
+      "destination": "/living-year-2027/",
+      "permanent": true
+    },
+    {
       "source": "/ja/frankston-2035",
       "destination": "/ja/frankston-the-other-side/",
       "permanent": true
