@@ -1097,6 +1097,54 @@
 1280
 ]
 ],
+"26_living_year/living-year-celestial-wheel.jpg": [
+1024,
+1536,
+[
+640,
+1024
+]
+],
+"26_living_year/living-year-cultivator.jpg": [
+1024,
+1536,
+[
+640,
+1024
+]
+],
+"26_living_year/living-year-frankston-coast.jpg": [
+1024,
+1536,
+[
+640,
+1024
+]
+],
+"26_living_year/living-year-old-vic-proclamation.jpg": [
+1055,
+1491,
+[
+640,
+1055
+]
+],
+"26_living_year/living-year-orrery.jpg": [
+1672,
+941,
+[
+640,
+1280
+]
+],
+"26_living_year/living-year-young-observer.jpg": [
+1024,
+1536,
+[
+640,
+1024
+]
+],
 "auralia/edition-01/01_Lock_Screens/01_Auralia_the-gold-between_LOCK.jpg": [
 1440,
 2560,

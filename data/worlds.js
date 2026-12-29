@@ -27,7 +27,8 @@
       { slug: 'frankston-the-other-side', track: 'play', page: 'generated', shareArt: '25_frankston_other_side/frankston-the-other-side-waterfront.png', short: 'Walk central Frankston from the waterfront to the station in a 3D map.' },
       { slug: 'stomps', track: 'play', page: 'existing', href: '/stomps.html', shareArt: 'stomps/media/stompz-golden-omen.jpg', short: 'STOMPS: a Frankston character in film.' },
       { slug: 'meta-pet', track: 'learning', page: 'existing', href: '/meta-pet.html', short: 'A local-first classroom companion.' },
-      { slug: 'teacher-tools', track: 'learning', page: 'existing', href: '/teacher-tools.html', short: 'Printable, Victoria-aware classroom templates.' }
+      { slug: 'teacher-tools', track: 'learning', page: 'existing', href: '/teacher-tools.html', short: 'Printable, Victoria-aware classroom templates.' },
+      { slug: 'living-year-2027', track: 'learning', page: 'generated', shareArt: '26_living_year/living-year-orrery.jpg', short: 'Illustrated Frankston almanac: sky, seasons and civic memory.' }
     ]
   };
   map.worlds.forEach(function (w) { if (!w.href) w.href = '/' + w.slug + '/'; });
